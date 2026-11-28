@@ -12,18 +12,18 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**174** open roles at **32** companies (tracking 83) · last updated **November 27, 2026**
+**173** open roles at **32** companies (tracking 83) · last updated **November 28, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [54 roles](#internships-software-engineering) | [60 roles](#internships-data-science-ml--ai) | [18 roles](#internships-product--design) |
+| 🎓 **Internships** | [54 roles](#internships-software-engineering) | [60 roles](#internships-data-science-ml--ai) | [17 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [33 roles](#new-grad--entry-level-software-engineering) | [6 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Coinbase** | Security Engineer Intern 🆕 | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
+| **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
 | **Airbnb** | Software Engineering Intern (BS/MS) | San Francisco, California | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) | Nov 18 |
 | **Palantir** | Software Engineer, Internship - Connectivity Platform and Product | Denver, CO<br>New York, NY | [Apply](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) | Nov 10 |
 | **Match Group** | Backend Engineer Intern | Palo Alto, California<br>Los Angeles, California | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3) | Nov 6 |
@@ -168,7 +168,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Coinbase** | Associate Product Manager Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) | Sep 8 |
 | **Coinbase** | Product Design Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339) | Sep 8 |
 | **DoorDash** | Product Design, Intern (Summer 2027) | San Francisco, CA<br>New York, NY | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) | Sep 3 |
-| **Palantir** | Product Designer, Internship - US Government | Palo Alto, CA | [Apply](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) | Jul 31 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
