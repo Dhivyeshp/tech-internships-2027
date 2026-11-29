@@ -12,7 +12,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**173** open roles at **32** companies (tracking 83) · last updated **November 28, 2026**
+**173** open roles at **32** companies (tracking 83) · last updated **November 29, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
