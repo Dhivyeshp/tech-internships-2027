@@ -1,6 +1,53 @@
 {
   "listings": [
     {
+      "key": "greenhouse:gusto:8415853",
+      "ats": "greenhouse",
+      "slug": "gusto",
+      "company": "Gusto",
+      "title": "Software Engineer Internship (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "New York, NY - Hybrid",
+        "San Francisco, CA - Hybrid"
+      ],
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+      "firstSeen": "2026-12-01",
+      "posted": "2026-11-30"
+    },
+    {
+      "key": "greenhouse:waymo:8418200",
+      "ats": "greenhouse",
+      "slug": "waymo",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Mountain View, CA, USA"
+      ],
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+      "firstSeen": "2026-12-01",
+      "posted": "2026-11-30"
+    },
+    {
+      "key": "lever:zoox:1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+      "ats": "lever",
+      "slug": "zoox",
+      "company": "Zoox",
+      "title": "PhD Data Scientist Intern [Summer 2027]",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Foster City, CA",
+        "Boston, MA"
+      ],
+      "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+      "firstSeen": "2026-12-01",
+      "posted": "2026-11-30"
+    },
+    {
       "key": "greenhouse:coinbase:8415869",
       "ats": "greenhouse",
       "slug": "coinbase",
@@ -1490,22 +1537,6 @@
       "posted": "2026-10-01"
     },
     {
-      "key": "greenhouse:pinterest:7838591",
-      "ats": "greenhouse",
-      "slug": "pinterest",
-      "company": "Pinterest",
-      "title": "University Grad Software Engineer 2027 (USA)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA, US",
-        "Remote, US"
-      ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838591",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
-    },
-    {
       "key": "greenhouse:pinterest:8138090",
       "ats": "greenhouse",
       "slug": "pinterest",
@@ -1592,59 +1623,6 @@
         "New York, NY, US"
       ],
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
-    },
-    {
-      "key": "greenhouse:pinterest:8140219",
-      "ats": "greenhouse",
-      "slug": "pinterest",
-      "company": "Pinterest",
-      "title": "Master's University Grad Machine Learning Engineer 2027 (USA)",
-      "level": "newgrad",
-      "category": "data",
-      "locations": [
-        "San Francisco, CA, US",
-        "Palo Alto, CA, US",
-        "Seattle, WA, US",
-        "New York, NY, US"
-      ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140219",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
-    },
-    {
-      "key": "greenhouse:pinterest:8140363",
-      "ats": "greenhouse",
-      "slug": "pinterest",
-      "company": "Pinterest",
-      "title": "PhD University Grad Machine Learning Engineer (USA)",
-      "level": "newgrad",
-      "category": "data",
-      "locations": [
-        "San Francisco, CA, US",
-        "Palo Alto, CA, US",
-        "Seattle, WA, US"
-      ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140363",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
-    },
-    {
-      "key": "greenhouse:pinterest:8140389",
-      "ats": "greenhouse",
-      "slug": "pinterest",
-      "company": "Pinterest",
-      "title": "Master's University Grad Data Scientist (USA)",
-      "level": "newgrad",
-      "category": "data",
-      "locations": [
-        "San Francisco, CA, US",
-        "Palo Alto, CA, US",
-        "Seattle, WA, US",
-        "New York, NY, US"
-      ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140389",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-01"
     },
@@ -1865,22 +1843,6 @@
       "posted": "2026-09-24"
     },
     {
-      "key": "ashby:notion:2b587e66-deac-421a-a824-9415ba78b5a7",
-      "ats": "ashby",
-      "slug": "notion",
-      "company": "Notion",
-      "title": "Software Engineer Intern, Mobile (Winter 2027)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, California",
-        "New York, New York"
-      ],
-      "url": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-24"
-    },
-    {
       "key": "ashby:ramp:a13ae586-f4cb-4385-8822-c42b9b54ed74",
       "ats": "ashby",
       "slug": "ramp",
@@ -1983,21 +1945,6 @@
         "San Francisco, CA"
       ],
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-23"
-    },
-    {
-      "key": "greenhouse:waymo:8224729",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Software Engineer",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Mountain View, California"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8224729",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-23"
     },
@@ -2509,21 +2456,6 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-02"
-    },
-    {
-      "key": "lever:palantir:701a9307-0619-45d3-b077-cabe9897cd12",
-      "ats": "lever",
-      "slug": "palantir",
-      "company": "Palantir",
-      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Honolulu, HI"
-      ],
-      "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-31"
     },
     {
       "key": "ashby:sierra:149f368c-52d5-408f-ba26-ad888f318a00",
