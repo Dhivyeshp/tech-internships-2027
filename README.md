@@ -12,17 +12,18 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**169** open roles at **33** companies (tracking 83) · last updated **December 1, 2026**
+**171** open roles at **33** companies (tracking 83) · last updated **December 2, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [53 roles](#internships-software-engineering) | [62 roles](#internships-data-science-ml--ai) | [17 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [31 roles](#new-grad--entry-level-software-engineering) | [3 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [52 roles](#internships-software-engineering) | [62 roles](#internships-data-science-ml--ai) | [18 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [33 roles](#new-grad--entry-level-software-engineering) | [3 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Robinhood** | Software Engineering Intern, iOS (Summer 2027) 🆕 | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Dec 1 |
 | **Gusto** | Software Engineer Internship (Summer 2027) 🆕 | New York, NY - Hybrid<br>San Francisco, CA - Hybrid | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8415853) | Nov 30 |
 | **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
 | **Airbnb** | Software Engineering Intern (BS/MS) | San Francisco, California | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) | Nov 18 |
@@ -32,7 +33,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Match Group** | Android Engineer Intern | Los Angeles, California | [Apply](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d) | Nov 6 |
 | **Notion** | Software Engineering Intern, iOS (Summer 2027) | New York, New York | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | Nov 6 |
 | **Notion** | Software Engineering Intern, Frontend (Summer 2027) | New York, New York<br>San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | Nov 6 |
-| **Samsara** | Software Engineering Internship - San Francisco | San Francisco - SF9 | [Apply](https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786) | Nov 6 |
 | **Waymo** | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832) | Nov 6 |
 | **Figma** | PhD Intern, Software Engineer - Interaction Design (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) | Nov 4 |
 | **Palantir** | Software Engineer, Internship - Data Connectors | New York, NY | [Apply](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) | Nov 4 |
@@ -63,7 +63,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Anduril** | 2027 Flight Software Engineer Intern | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007) | Sep 15 |
 | **DoorDash** | Software Engineer, Intern (Summer 2027) - US | New York, NY<br>San Francisco, CA<br>Sunnyvale, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | Sep 14 |
 | **Figma** | Software Engineer Intern (Summer 2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | Sep 14 |
-| **Lyft** | Software Engineer Intern, Backend (Summer 2027 - SF) | San Francisco, CA | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002) | Sep 11 |
 | **Hex** | Product Engineer Intern | San Francisco | [Apply](https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30) | Sep 9 |
 | **Coinbase** | Software Engineer Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315) | Sep 8 |
 | **Scale AI** | Software Engineering Intern (Summer 2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) | Sep 4 |
@@ -152,6 +151,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Robinhood** | Product Design Intern (Summer 2027) 🆕 | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | Dec 1 |
 | **Rubrik** | Product Management Intern (MSP), Winter 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) | Nov 24 |
 | **Snowflake** | Product Management Intern (Summer 2027) | US-CA-Menlo Park | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | Nov 24 |
 | **Zoox** | UX Designer Intern [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) | Nov 17 |
@@ -176,6 +176,8 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) 🆕 | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Dec 2 |
+| **Verkada** | Embedded Software Engineer - University Graduate 2027 🆕 | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | Dec 1 |
 | **Affirm** | Software Engineer I, Backend (Streaming Infra) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Nov 21 |
 | **Twitch** | Software Engineer I, Commerce | Seattle, WA<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002) | Nov 18 |
 | **Affirm** | Software Engineer I, Backend (Continuous Delivery) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Nov 12 |
