@@ -198,21 +198,6 @@
       "posted": "2026-11-19"
     },
     {
-      "key": "greenhouse:airbnb:8360478",
-      "ats": "greenhouse",
-      "slug": "airbnb",
-      "company": "Airbnb",
-      "title": "Software Engineering Intern (BS/MS)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, California"
-      ],
-      "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-18"
-    },
-    {
       "key": "greenhouse:twitch:8949388002",
       "ats": "greenhouse",
       "slug": "twitch",
@@ -288,21 +273,6 @@
       "posted": "2026-11-12"
     },
     {
-      "key": "greenhouse:spacex:8939697002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Aerospace Software (Starfall)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Hawthorne, CA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-12"
-    },
-    {
       "key": "lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db",
       "ats": "lever",
       "slug": "zoox",
@@ -316,21 +286,6 @@
       "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-12"
-    },
-    {
-      "key": "greenhouse:rubrik:8346967",
-      "ats": "greenhouse",
-      "slug": "rubrik",
-      "company": "Rubrik",
-      "title": "Product Management Intern (MSP), Summer 2027",
-      "level": "intern",
-      "category": "product",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-11"
     },
     {
       "key": "greenhouse:twitch:8934067002",
@@ -1326,7 +1281,7 @@
       "ats": "greenhouse",
       "slug": "affirm",
       "company": "Affirm",
-      "title": "IT Engineer Intern (Early Careers Summer 2027)",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
       "level": "intern",
       "category": "swe",
       "locations": [
@@ -1551,11 +1506,26 @@
       "posted": "2026-10-05"
     },
     {
+      "key": "greenhouse:affirm:8008645003",
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "company": "Affirm",
+      "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+      "firstSeen": "2026-12-03",
+      "posted": "2026-10-02"
+    },
+    {
       "key": "greenhouse:affirm:8011590003",
       "ats": "greenhouse",
       "slug": "affirm",
       "company": "Affirm",
-      "title": "Software Engineer Intern (Summer 2027)",
+      "title": "Software Engineer Intern (Summer 2027), Early Career",
       "level": "intern",
       "category": "swe",
       "locations": [
@@ -1745,21 +1715,6 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-30"
-    },
-    {
-      "key": "greenhouse:spacex:8854394002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software (Starfall)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Hawthorne, CA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-29"
     },
     {
       "key": "greenhouse:waymo:8234876",
@@ -2819,21 +2774,6 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8700578002",
       "firstSeen": "2026-11-24",
       "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:roblox:8072244",
-      "ats": "greenhouse",
-      "slug": "roblox",
-      "company": "Roblox",
-      "title": "[2027] Software Engineer, Early Career",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "San Mateo, CA, United States"
-      ],
-      "url": "https://careers.roblox.com/jobs/8072244?gh_jid=8072244",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-05"
     }
   ]
 }
