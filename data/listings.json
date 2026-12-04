@@ -1,6 +1,36 @@
 {
   "listings": [
     {
+      "key": "greenhouse:affirm:8222697003",
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Remote US"
+      ],
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "firstSeen": "2026-12-04",
+      "posted": "2026-12-04"
+    },
+    {
+      "key": "greenhouse:twitch:8971865002",
+      "ats": "greenhouse",
+      "slug": "twitch",
+      "company": "Twitch",
+      "title": "Software Engineer I, Ads",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
+      "firstSeen": "2026-12-04",
+      "posted": "2026-12-04"
+    },
+    {
       "key": "greenhouse:affirm:8221921003",
       "ats": "greenhouse",
       "slug": "affirm",
@@ -74,6 +104,36 @@
       ],
       "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
       "firstSeen": "2026-12-01",
+      "posted": "2026-11-30"
+    },
+    {
+      "key": "lever:spotify:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "ats": "lever",
+      "slug": "spotify",
+      "company": "Spotify",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "New York, NY"
+      ],
+      "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "firstSeen": "2026-12-04",
+      "posted": "2026-11-30"
+    },
+    {
+      "key": "lever:spotify:c71bde83-3569-4602-95ef-8bd438f24e56",
+      "ats": "lever",
+      "slug": "spotify",
+      "company": "Spotify",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "New York, NY"
+      ],
+      "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+      "firstSeen": "2026-12-04",
       "posted": "2026-11-30"
     },
     {
@@ -344,22 +404,6 @@
         "Denver, CO"
       ],
       "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-10"
-    },
-    {
-      "key": "greenhouse:pinterest:8350814",
-      "ats": "greenhouse",
-      "slug": "pinterest",
-      "company": "Pinterest",
-      "title": "Product Design Intern (USA)",
-      "level": "intern",
-      "category": "product",
-      "locations": [
-        "San Francisco, CA, US",
-        "Remote, US"
-      ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-10"
     },
@@ -1476,21 +1520,6 @@
       "posted": "2026-10-05"
     },
     {
-      "key": "greenhouse:waymo:8257159",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "Mountain View, CA, USA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8257159",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-05"
-    },
-    {
       "key": "greenhouse:waymo:8257205",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -1534,22 +1563,6 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-02"
-    },
-    {
-      "key": "greenhouse:pinterest:7838577",
-      "ats": "greenhouse",
-      "slug": "pinterest",
-      "company": "Pinterest",
-      "title": "Software Engineer Intern 2027 (USA)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA, US",
-        "Remote, US"
-      ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
     },
     {
       "key": "greenhouse:pinterest:8138090",
@@ -2067,21 +2080,6 @@
         "Quincy, Massachusetts, United States"
       ],
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-15"
-    },
-    {
-      "key": "greenhouse:andurilindustries:5239083007",
-      "ats": "greenhouse",
-      "slug": "andurilindustries",
-      "company": "Anduril",
-      "title": "2027 Flight Software Engineer Intern",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Costa Mesa, California, United States"
-      ],
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-15"
     },
