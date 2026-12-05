@@ -12,11 +12,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**167** open roles at **33** companies (tracking 83) · last updated **December 4, 2026**
+**166** open roles at **33** companies (tracking 83) · last updated **December 5, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [49 roles](#internships-software-engineering) | [64 roles](#internships-data-science-ml--ai) | [16 roles](#internships-product--design) |
+| 🎓 **Internships** | [49 roles](#internships-software-engineering) | [63 roles](#internships-data-science-ml--ai) | [16 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [32 roles](#new-grad--entry-level-software-engineering) | [3 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
@@ -84,7 +84,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Waymo** | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) | Nov 30 |
 | **Zoox** | PhD Data Scientist Intern [Summer 2027] | Foster City, CA<br>Boston, MA | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Nov 30 |
 | **Zoox** | Supply Chain AI Intern [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) | Nov 20 |
-| **Waymo** | 2027 Summer Intern, PhD, Agentic AI | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8401116) | Nov 19 |
 | **Anduril** | 2027 Machine Learning Engineer Intern | Santa Ana, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007) | Nov 17 |
 | **Zoox** | Data Scientist Intern [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) | Nov 12 |
 | **Zoox** | AI Engineering Intern, Operational Safety [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Nov 7 |
@@ -175,7 +174,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 |---|---|---|:---:|---|
 | **Affirm** | Software Engineer I, Backend 🆕 | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Dec 4 |
 | **Twitch** | Software Engineer I, Ads 🆕 | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) | Dec 4 |
-| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) 🆕 | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Dec 2 |
+| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Dec 2 |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | Dec 1 |
 | **Affirm** | Software Engineer I, Backend (Streaming Infra) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Nov 21 |
 | **Twitch** | Software Engineer I, Commerce | Seattle, WA<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002) | Nov 18 |

@@ -243,21 +243,6 @@
       "posted": "2026-11-20"
     },
     {
-      "key": "greenhouse:waymo:8401116",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, PhD, Agentic AI",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "Mountain View, California, United States"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-19"
-    },
-    {
       "key": "greenhouse:twitch:8949388002",
       "ats": "greenhouse",
       "slug": "twitch",
