@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:waymo:8465430",
+      "ats": "greenhouse",
+      "slug": "waymo",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Mountain View, California, United States"
+      ],
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+      "firstSeen": "2026-12-10",
+      "posted": "2026-12-09"
+    },
+    {
       "key": "greenhouse:mercury:6284031004",
       "ats": "greenhouse",
       "slug": "mercury",
@@ -180,36 +195,6 @@
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
       "firstSeen": "2026-12-02",
       "posted": "2026-12-01"
-    },
-    {
-      "key": "lever:spotify:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-      "ats": "lever",
-      "slug": "spotify",
-      "company": "Spotify",
-      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "New York, NY"
-      ],
-      "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-      "firstSeen": "2026-12-04",
-      "posted": "2026-11-30"
-    },
-    {
-      "key": "lever:spotify:c71bde83-3569-4602-95ef-8bd438f24e56",
-      "ats": "lever",
-      "slug": "spotify",
-      "company": "Spotify",
-      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "New York, NY"
-      ],
-      "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
-      "firstSeen": "2026-12-04",
-      "posted": "2026-11-30"
     },
     {
       "key": "greenhouse:waymo:8418200",
@@ -1517,6 +1502,36 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-08"
+    },
+    {
+      "key": "greenhouse:affirm:8008649003",
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "company": "Affirm",
+      "title": "Software Engineer, Early Career (NYC)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
+      "firstSeen": "2026-12-10",
+      "posted": "2026-10-06"
+    },
+    {
+      "key": "greenhouse:affirm:8010617003",
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "company": "Affirm",
+      "title": "Software Engineer, Early Career (SF)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Francisco, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
+      "firstSeen": "2026-12-10",
+      "posted": "2026-10-06"
     },
     {
       "key": "greenhouse:lyft:8817974002",
