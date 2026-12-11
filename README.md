@@ -12,19 +12,19 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**167** open roles at **31** companies (tracking 83) · last updated **December 10, 2026**
+**161** open roles at **31** companies (tracking 83) · last updated **December 11, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [49 roles](#internships-software-engineering) | [61 roles](#internships-data-science-ml--ai) | [18 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [33 roles](#new-grad--entry-level-software-engineering) | [3 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [48 roles](#internships-software-engineering) | [60 roles](#internships-data-science-ml--ai) | [16 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [30 roles](#new-grad--entry-level-software-engineering) | [4 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
 | **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation 🆕 | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Dec 9 |
-| **Mercury** | Software Engineering Intern - Summer 2027 🆕 | New York, NY or San Francisco, CA | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) | Dec 8 |
+| **Mercury** | Software Engineering Intern - Summer 2027 | New York, NY or San Francisco, CA | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) | Dec 8 |
 | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Dec 1 |
 | **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
 | **Palantir** | Software Engineer, Internship - Connectivity Platform and Product | Denver, CO<br>New York, NY | [Apply](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) | Nov 10 |
@@ -47,7 +47,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Palantir** | Software Engineer, Internship - Query Engines | New York, NY | [Apply](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) | Oct 19 |
 | **Point72** | 2027 Summer Internship – Software Engineer | New York, NY | [Apply](https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002) | Oct 14 |
 | **Anduril** | 2027 Firmware Engineer Intern | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) | Oct 13 |
-| **Figma** | PhD Intern, Software Engineer - Graphics (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004) | Oct 13 |
 | **Affirm** | IT Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011375003) | Oct 9 |
 | **Coinbase** | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Oct 9 |
 | **DoorDash** | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA<br>Sunnyvale, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) | Oct 8 |
@@ -79,7 +78,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Waymo** | 2027 Summer Intern, BS/MS, Machine Learning Engineer 🆕 | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Dec 8 |
+| **Waymo** | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Dec 8 |
 | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US<br>Seattle, WA, US | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | Dec 7 |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8458009) | Dec 7 |
 | **Waymo** | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) | Nov 30 |
@@ -102,7 +101,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8287385) | Oct 23 |
 | **Waymo** | 2027 Summer Intern, PhD, AI Foundations - Recipes | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8306841) | Oct 22 |
 | **Scale AI** | Machine Learning Research Intern (Summer 2027) | New York, NY<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | Oct 19 |
-| **Waymo** | 2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8283558) | Oct 19 |
+| **Waymo** | 2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8283558) | Oct 19 |
 | **Waymo** | 2027 Summer Intern, PhD, Research Scientist, Visual Reasoning | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8292367) | Oct 19 |
 | **Duolingo** | Data Scientist, Intern (PhD) | New York, NY<br>Pittsburgh, PA | [Apply](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002) | Oct 15 |
 | **Point72** | 2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research | New York, NY | [Apply](https://boards.greenhouse.io/point72/jobs/8885299002?gh_jid=8885299002) | Oct 14 |
@@ -122,7 +121,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Pinterest** | UX Quantitative Research Intern (USA) | Remote, US<br>San Francisco, CA, US<br>Seattle, WA, US<br>+1 more | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | Oct 1 |
 | **Stripe** | PhD Data Scientist, Intern | New York, Seattle, South San Francisco HQ | [Apply](https://stripe.com/jobs/search?gh_jid=8194283) | Oct 1 |
 | **Stripe** | Data Analyst, Intern | New York, Seattle, South San Francisco HQ | [Apply](https://stripe.com/jobs/search?gh_jid=8194291) | Oct 1 |
-| **Waymo** | 2027 Summer Intern, PhD, Planner Machine Learning | San Francisco, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8234876) | Sep 29 |
 | **Lyft** | Applied Scientist Intern, PhD (Summer 2027) | San Francisco, CA | [Apply](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | Sep 28 |
 | **Waymo** | 2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8237997) | Sep 28 |
 | **DoorDash** | Machine Learning Intern (PhD) - Summer 2027 | San Francisco, CA<br>Sunnyvale, CA<br>New York City, NY<br>+1 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | Sep 25 |
@@ -147,7 +145,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Zoox** | UX Researcher Intern, Rider Experience [Summer 2027] 🆕 | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) | Dec 8 |
+| **Zoox** | UX Researcher Intern, Rider Experience [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) | Dec 8 |
 | **Duolingo** | Motion Designer Thrive Intern | Detroit, MI | [Apply](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | Dec 7 |
 | **Robinhood** | Product Design Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | Dec 1 |
 | **Rubrik** | Product Management Intern (MSP), Winter 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) | Nov 24 |
@@ -155,7 +153,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Zoox** | UX Designer Intern [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) | Nov 17 |
 | **Notion** | Product Design Intern (Summer 2027) | New York, New York | [Apply](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | Nov 10 |
 | **Rubrik** | Product Management Intern (RCV), Summer 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601) | Nov 10 |
-| **Duolingo** | Product Designer, Thrive Intern | Pittsburgh, PA | [Apply](https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002) | Nov 9 |
 | **Match Group** | Product Design Intern | Los Angeles, California | [Apply](https://jobs.lever.co/matchgroup/dff2b57b-17a7-4ac7-b193-1ca6f143cfc2) | Nov 6 |
 | **Match Group** | User Experience Research Intern | Los Angeles, California | [Apply](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) | Nov 6 |
 | **Stripe** | Product Design Intern | San Francisco, Seattle, New York City | [Apply](https://stripe.com/jobs/search?gh_jid=8332681) | Nov 5 |
@@ -163,7 +160,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Databricks** | Product Design Intern (2027 Start) | San Francisco, California<br>Seattle, Washington | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) | Oct 9 |
 | **Figma** | Product Design Intern (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) | Sep 14 |
 | **Coinbase** | Associate Product Manager Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) | Sep 8 |
-| **Coinbase** | Product Design Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339) | Sep 8 |
 | **DoorDash** | Product Design, Intern (Summer 2027) | San Francisco, CA<br>New York, NY | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) | Sep 3 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
@@ -174,9 +170,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 |---|---|---|:---:|---|
 | **Affirm** | Software Engineer I, Backend | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Dec 4 |
 | **Twitch** | Software Engineer I, Ads | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) | Dec 4 |
-| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Dec 2 |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | Dec 1 |
-| **Affirm** | Software Engineer I, Backend (Streaming Infra) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Nov 21 |
 | **Twitch** | Software Engineer I, Commerce | Seattle, WA<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002) | Nov 18 |
 | **Anduril** | 2027 New Grad Information Security Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007) | Nov 10 |
 | **Twitch** | Software Dev Engineer I - Security Platform | San Francisco, CA<br>Seattle, WA<br>Irvine, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8929545002) | Nov 4 |
@@ -186,7 +180,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Affirm** | Analyst, Early Career (Full Stack) | New York, New York, United States<br>San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | Oct 21 |
 | **Palantir** | Software Engineer, New Grad - Query Engines | New York, NY | [Apply](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | Oct 19 |
 | **SpaceX** | New Graduate Engineer, Infrastructure | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) | Oct 16 |
-| **Affirm** | Software Engineer I, Fullstack (Search) | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Oct 15 |
 | **Twitch** | Software Engineer I - Community Growth | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8879673002) | Oct 8 |
 | **Affirm** | Software Engineer, Early Career (NYC) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | Oct 6 |
 | **Affirm** | Software Engineer, Early Career (SF) | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | Oct 6 |
@@ -212,6 +205,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Roblox** | [2027] Data Scientist - PhD Early Career - Economy 🆕 | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Dec 11 |
 | **Roblox** | [2027] Data Scientist - PhD Early Career - Safety | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) | Nov 16 |
 | **Jump Trading** | Campus Quantitative Researcher \| Trading Team PhD/Postdoc (Full-Time) | New York | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8209424) | Sep 22 |
 | **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | [Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) | Sep 3 |
