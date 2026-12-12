@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:pinterest:8443069",
+      "ats": "greenhouse",
+      "slug": "pinterest",
+      "company": "Pinterest",
+      "title": "Product Manager Intern 2027 (USA)",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "San Francisco, CA, US"
+      ],
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+      "firstSeen": "2026-12-12",
+      "posted": "2026-12-12"
+    },
+    {
       "key": "greenhouse:roblox:8379556",
       "ats": "greenhouse",
       "slug": "roblox",
@@ -13,6 +28,21 @@
       ],
       "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
       "firstSeen": "2026-12-11",
+      "posted": "2026-12-11"
+    },
+    {
+      "key": "greenhouse:spacex:8743440002",
+      "ats": "greenhouse",
+      "slug": "spacex",
+      "company": "SpaceX",
+      "title": "New Graduate Software Engineer (Starshield)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
+      "firstSeen": "2026-12-12",
       "posted": "2026-12-11"
     },
     {
@@ -2544,142 +2574,6 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
       "firstSeen": "2026-11-24",
       "posted": "2026-08-19"
-    },
-    {
-      "key": "ashby:notion:3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
-      "ats": "ashby",
-      "slug": "notion",
-      "company": "Notion",
-      "title": "Software Engineer Intern (Summer 2027)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, California",
-        "New York, New York"
-      ],
-      "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "ashby:notion:e32799d2-8ef8-4803-8189-c72514afa816",
-      "ats": "ashby",
-      "slug": "notion",
-      "company": "Notion",
-      "title": "Software Engineer, New Grad (Dec 2026)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "San Francisco, California"
-      ],
-      "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:spacex:8696058002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:spacex:8696080002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:spacex:8696097002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Bastrop, TX"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:spacex:8696143002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:spacex:8696156002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Bastrop, TX"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:spacex:8696158002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
-    },
-    {
-      "key": "greenhouse:twitch:8700578002",
-      "ats": "greenhouse",
-      "slug": "twitch",
-      "company": "Twitch",
-      "title": "Software Engineer I, Payments",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8700578002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-14"
     }
   ]
 }
