@@ -61,21 +61,6 @@
       "posted": "2026-12-09"
     },
     {
-      "key": "greenhouse:mercury:6284031004",
-      "ats": "greenhouse",
-      "slug": "mercury",
-      "company": "Mercury",
-      "title": "Software Engineering Intern - Summer 2027",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "New York, NY or San Francisco, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
-      "firstSeen": "2026-12-08",
-      "posted": "2026-12-08"
-    },
-    {
       "key": "greenhouse:waymo:8464008",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -2115,6 +2100,22 @@
       ],
       "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
       "firstSeen": "2026-11-24",
+      "posted": "2026-09-14"
+    },
+    {
+      "key": "greenhouse:robinhood:8142961",
+      "ats": "greenhouse",
+      "slug": "robinhood",
+      "company": "Robinhood",
+      "title": "Software Engineering Intern, Android (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Menlo Park, CA",
+        "New York, NY"
+      ],
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+      "firstSeen": "2026-12-15",
       "posted": "2026-09-14"
     },
     {

@@ -12,7 +12,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**159** open roles at **31** companies (tracking 83) · last updated **December 14, 2026**
+**159** open roles at **30** companies (tracking 83) · last updated **December 15, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
@@ -24,7 +24,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
 | **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Dec 9 |
-| **Mercury** | Software Engineering Intern - Summer 2027 | New York, NY or San Francisco, CA | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) | Dec 8 |
 | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Dec 1 |
 | **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
 | **Palantir** | Software Engineer, Internship - Connectivity Platform and Product | Denver, CO<br>New York, NY | [Apply](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) | Nov 10 |
@@ -60,6 +59,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Anduril** | Winter 2027 Software Engineer Co-op | Quincy, Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007) | Sep 15 |
 | **DoorDash** | Software Engineer, Intern (Summer 2027) - US | New York, NY<br>San Francisco, CA<br>Sunnyvale, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | Sep 14 |
 | **Figma** | Software Engineer Intern (Summer 2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | Sep 14 |
+| **Robinhood** | Software Engineering Intern, Android (Summer 2027) | Menlo Park, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) | Sep 14 |
 | **Hex** | Product Engineer Intern | San Francisco | [Apply](https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30) | Sep 9 |
 | **Coinbase** | Software Engineer Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315) | Sep 8 |
 | **Scale AI** | Software Engineering Intern (Summer 2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) | Sep 4 |
@@ -144,7 +144,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Pinterest** | Product Manager Intern 2027 (USA) 🆕 | San Francisco, CA, US | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Dec 12 |
+| **Pinterest** | Product Manager Intern 2027 (USA) | San Francisco, CA, US | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Dec 12 |
 | **Zoox** | UX Researcher Intern, Rider Experience [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) | Dec 8 |
 | **Duolingo** | Motion Designer Thrive Intern | Detroit, MI | [Apply](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | Dec 7 |
 | **Robinhood** | Product Design Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | Dec 1 |
