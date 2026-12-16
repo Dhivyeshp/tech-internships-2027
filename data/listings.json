@@ -1,6 +1,37 @@
 {
   "listings": [
     {
+      "key": "greenhouse:andurilindustries:5275839007",
+      "ats": "greenhouse",
+      "slug": "andurilindustries",
+      "company": "Anduril",
+      "title": "2027 Software Engineer Intern - Connected Warfare",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Washington, District of Columbia, United States"
+      ],
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-16"
+    },
+    {
+      "key": "greenhouse:andurilindustries:5277788007",
+      "ats": "greenhouse",
+      "slug": "andurilindustries",
+      "company": "Anduril",
+      "title": "2027 New Grad Product Manager",
+      "level": "newgrad",
+      "category": "product",
+      "locations": [
+        "Costa Mesa, California, United States",
+        "Washington, District of Columbia, United States"
+      ],
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-16"
+    },
+    {
       "key": "greenhouse:instacart:8487902",
       "ats": "greenhouse",
       "slug": "instacart",
@@ -134,6 +165,21 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
       "firstSeen": "2026-12-12",
       "posted": "2026-12-11"
+    },
+    {
+      "key": "greenhouse:robinhood:8469698",
+      "ats": "greenhouse",
+      "slug": "robinhood",
+      "company": "Robinhood",
+      "title": "Associate Product Manager",
+      "level": "newgrad",
+      "category": "product",
+      "locations": [
+        "New York, NY"
+      ],
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-09"
     },
     {
       "key": "greenhouse:waymo:8465430",
@@ -436,6 +482,21 @@
       "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-16"
+    },
+    {
+      "key": "greenhouse:spacex:8939697002",
+      "ats": "greenhouse",
+      "slug": "spacex",
+      "company": "SpaceX",
+      "title": "New Graduate Engineer, Aerospace Software (Starfall)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-11-12"
     },
     {
       "key": "lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db",
@@ -1013,23 +1074,6 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-24"
-    },
-    {
-      "key": "greenhouse:mongodb:8209134",
-      "ats": "greenhouse",
-      "slug": "mongodb",
-      "company": "MongoDB",
-      "title": "2027 - Software Engineering Intern, AMER",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Austin",
-        "New York City",
-        "San Francisco"
-      ],
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-23"
     },
     {
       "key": "greenhouse:waymo:8287385",
@@ -1789,6 +1833,21 @@
       "posted": "2026-09-30"
     },
     {
+      "key": "greenhouse:spacex:8854394002",
+      "ats": "greenhouse",
+      "slug": "spacex",
+      "company": "SpaceX",
+      "title": "New Graduate Engineer, Software (Starfall)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-09-29"
+    },
+    {
       "key": "greenhouse:lyft:8843341002",
       "ats": "greenhouse",
       "slug": "lyft",
@@ -1896,21 +1955,6 @@
         "New York, NY (HQ)"
       ],
       "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-24"
-    },
-    {
-      "key": "ashby:ramp:b66be397-240b-41a6-9b05-493299b270a9",
-      "ats": "ashby",
-      "slug": "ramp",
-      "company": "Ramp",
-      "title": "Software Engineering Intern, iOS",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "New York, NY (HQ)"
-      ],
-      "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-24"
     },
@@ -2033,21 +2077,6 @@
         "New York, NY"
       ],
       "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-21"
-    },
-    {
-      "key": "greenhouse:waymo:8221795",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "Mountain View, California, USA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-21"
     },

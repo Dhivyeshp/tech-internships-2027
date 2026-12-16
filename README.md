@@ -12,17 +12,18 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**162** open roles at **30** companies (tracking 83) · last updated **December 16, 2026**
+**164** open roles at **29** companies (tracking 83) · last updated **December 16, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [47 roles](#internships-software-engineering) | [61 roles](#internships-data-science-ml--ai) | [15 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [31 roles](#new-grad--entry-level-software-engineering) | [5 roles](#new-grad--entry-level-data-science-ml--ai) | [3 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [46 roles](#internships-software-engineering) | [60 roles](#internships-data-science-ml--ai) | [15 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [33 roles](#new-grad--entry-level-software-engineering) | [5 roles](#new-grad--entry-level-data-science-ml--ai) | [5 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Anduril** | 2027 Software Engineer Intern - Connected Warfare 🆕 | Washington, District of Columbia, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | Dec 16 |
 | **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Dec 9 |
 | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Dec 1 |
 | **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
@@ -39,7 +40,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Zoox** | Software Engineer Intern, Software Platforms & Product [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) | Oct 30 |
 | **Zoox** | Software Engineer Intern, Software Systems [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) | Oct 30 |
 | **Figma** | PhD Intern, Security Engineer (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | Oct 29 |
-| **MongoDB** | 2027 - Software Engineering Intern, AMER | Austin<br>New York City<br>San Francisco | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) | Oct 23 |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Warp Speed | New York, NY | [Apply](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) | Oct 22 |
 | **Twitch** | Undergrad Software Engineering Intern (Grad Year: Winter 2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8886605002) | Oct 22 |
 | **Twitch** | Undergrad Software Engineering Intern (Grad Year: Spring 2028) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8886748002) | Oct 22 |
@@ -54,7 +54,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8240198) | Sep 30 |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8234161) | Sep 25 |
 | **Ramp** | Software Engineering Intern, Frontend | New York, NY (HQ) | [Apply](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) | Sep 24 |
-| **Ramp** | Software Engineering Intern, iOS | New York, NY (HQ) | [Apply](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) | Sep 24 |
 | **Ramp** | Software Engineering Intern, Android | New York, NY (HQ) | [Apply](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) | Sep 24 |
 | **Anduril** | Winter 2027 Software Engineer Co-op | Quincy, Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007) | Sep 15 |
 | **DoorDash** | Software Engineer, Intern (Summer 2027) - US | New York, NY<br>San Francisco, CA<br>Sunnyvale, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | Sep 14 |
@@ -131,7 +130,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Waymo** | 2027 Summer Intern, PhD, Data Science | Mountain View, CA, USA<br>San Francisco, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8221956) | Sep 22 |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | San Francisco, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8223735) | Sep 22 |
 | **Figma** | PhD Intern, Data Science (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004) | Sep 21 |
-| **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model | Mountain View, California, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8221795) | Sep 21 |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation | Mountain View, California, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8221851) | Sep 21 |
 | **Ramp** | Applied Scientist Intern | New York, NY (HQ) | [Apply](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | Sep 15 |
 | **Waymo** | 2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8197899) | Sep 14 |
@@ -175,6 +173,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Twitch** | Software Engineer I, Ads | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) | Dec 4 |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | Dec 1 |
 | **Twitch** | Software Engineer I, Commerce | Seattle, WA<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002) | Nov 18 |
+| **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) | Nov 12 |
 | **Anduril** | 2027 New Grad Information Security Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007) | Nov 10 |
 | **Twitch** | Software Dev Engineer I - Security Platform | San Francisco, CA<br>Seattle, WA<br>Irvine, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8929545002) | Nov 4 |
 | **Verkada** | Backend Software Engineer - University Graduate 2027 | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) | Nov 2 |
@@ -187,6 +186,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Affirm** | Software Engineer, Early Career (NYC) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | Oct 6 |
 | **Affirm** | Software Engineer, Early Career (SF) | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | Oct 6 |
 | **IMC Trading** | Software Engineer, Early Career | Chicago, United States | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101) | Sep 30 |
+| **SpaceX** | New Graduate Engineer, Software (Starfall) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002) | Sep 29 |
 | **Scale AI** | Software Engineer, Public Sector - New Grad | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) | Sep 23 |
 | **Anduril** | 2027 Early Career Firmware Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007) | Sep 22 |
 | **SpaceX** | New Graduate Engineer, Security Software (Starshield) | Hawthorne, CA<br>Washington, DC | [Apply](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) | Sep 11 |
@@ -217,6 +217,8 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Anduril** | 2027 New Grad Product Manager 🆕 | Costa Mesa, California, United States<br>Washington, District of Columbia, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Dec 16 |
+| **Robinhood** | Associate Product Manager | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) | Dec 9 |
 | **Anduril** | 2027 Early Career Associate Product Designer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007) | Oct 13 |
 | **Databricks** | Product Design New Grad (2027 Start) | San Francisco, California<br>Seattle, Washington | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002) | Oct 9 |
 | **DoorDash** | Product Design, Entry-Level (2027 start) | San Francisco, CA<br>New York, NY | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8188161) | Sep 10 |
