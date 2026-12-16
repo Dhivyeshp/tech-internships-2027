@@ -1,6 +1,96 @@
 {
   "listings": [
     {
+      "key": "greenhouse:instacart:8487902",
+      "ats": "greenhouse",
+      "slug": "instacart",
+      "company": "Instacart",
+      "title": "Machine Learning Engineer, PhD Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "United States - Remote"
+      ],
+      "url": "https://instacart.careers/job/?gh_jid=8487902",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
+      "key": "greenhouse:instacart:8487972",
+      "ats": "greenhouse",
+      "slug": "instacart",
+      "company": "Instacart",
+      "title": "Machine Learning PhD Intern, Economics",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "United States - Remote"
+      ],
+      "url": "https://instacart.careers/job/?gh_jid=8487972",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
+      "key": "greenhouse:roblox:8430269",
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "company": "Roblox",
+      "title": "[2027] Frontend Software Engineer, Early Career",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
+      "key": "greenhouse:roblox:8431693",
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "company": "Roblox",
+      "title": "[2027] Security Software Engineer, Early Career",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
+      "key": "greenhouse:roblox:8435831",
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "company": "Roblox",
+      "title": "[2027] Engine Software Engineer, Early Career",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
+      "key": "greenhouse:roblox:8486186",
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "company": "Roblox",
+      "title": "[2027] Machine Learning Engineer, Early Career",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+      "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
       "key": "greenhouse:pinterest:8443069",
       "ats": "greenhouse",
       "slug": "pinterest",
@@ -258,21 +348,6 @@
       "posted": "2026-11-25"
     },
     {
-      "key": "greenhouse:rubrik:8412766",
-      "ats": "greenhouse",
-      "slug": "rubrik",
-      "company": "Rubrik",
-      "title": "Product Management Intern (MSP), Winter 2027",
-      "level": "intern",
-      "category": "product",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-24"
-    },
-    {
       "key": "ashby:snowflake:322b82f6-4b18-4f86-ae34-007f55c4bdbf",
       "ats": "ashby",
       "slug": "snowflake",
@@ -434,21 +509,6 @@
         "Denver, CO"
       ],
       "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-10"
-    },
-    {
-      "key": "greenhouse:rubrik:8350601",
-      "ats": "greenhouse",
-      "slug": "rubrik",
-      "company": "Rubrik",
-      "title": "Product Management Intern (RCV), Summer 2027",
-      "level": "intern",
-      "category": "product",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "url": "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-10"
     },
@@ -1773,21 +1833,6 @@
         "Seattle, WA"
       ],
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-25"
-    },
-    {
-      "key": "greenhouse:waymo:8227411",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "Mountain View, CA, USA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-25"
     },
