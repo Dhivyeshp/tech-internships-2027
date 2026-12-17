@@ -12,12 +12,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**164** open roles at **29** companies (tracking 83) · last updated **December 16, 2026**
+**164** open roles at **29** companies (tracking 83) · last updated **December 17, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [46 roles](#internships-software-engineering) | [60 roles](#internships-data-science-ml--ai) | [15 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [33 roles](#new-grad--entry-level-software-engineering) | [5 roles](#new-grad--entry-level-data-science-ml--ai) | [5 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [46 roles](#internships-software-engineering) | [61 roles](#internships-data-science-ml--ai) | [15 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [31 roles](#new-grad--entry-level-software-engineering) | [6 roles](#new-grad--entry-level-data-science-ml--ai) | [5 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -76,6 +76,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Instacart** | Data Science PhD Intern 🆕 | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8488275) | Dec 16 |
 | **Instacart** | Machine Learning Engineer, PhD Intern 🆕 | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8487902) | Dec 15 |
 | **Instacart** | Machine Learning PhD Intern, Economics 🆕 | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8487972) | Dec 15 |
 | **Waymo** | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Dec 8 |
@@ -190,14 +191,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Scale AI** | Software Engineer, Public Sector - New Grad | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) | Sep 23 |
 | **Anduril** | 2027 Early Career Firmware Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007) | Sep 22 |
 | **SpaceX** | New Graduate Engineer, Security Software (Starshield) | Hawthorne, CA<br>Washington, DC | [Apply](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) | Sep 11 |
-| **SpaceX** | New Graduate Engineer, Software (Starship) | Hawthorne, CA<br>Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | Sep 8 |
+| **SpaceX** | New Graduate Engineer, Software (Starship) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | Sep 8 |
 | **DoorDash** | Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US | Los Angeles, CA<br>New York, NY<br>San Francisco, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) | Sep 4 |
 | **Scale AI** | Software Engineer - New Grad | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) | Sep 4 |
 | **Anduril** | 2027 Early Career Flight Software Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007) | Sep 2 |
 | **Sierra** | Software Engineer, Agent (New Grad 2027) | San Francisco, CA<br>New York, NY | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) | Aug 31 |
 | **Stripe** | Software Engineer, New Grad | San Francisco, Seattle, New York | [Apply](https://stripe.com/jobs/search?gh_jid=8128744) | Aug 31 |
-| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002) | Aug 19 |
-| **SpaceX** | New Graduate Engineer, Software (Application Software) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002) | Aug 19 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -208,6 +207,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Roblox** | [2027] Machine Learning Engineer, Early Career 🆕 | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Dec 15 |
 | **Roblox** | [2027] Data Scientist - PhD Early Career - Economy | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Dec 11 |
 | **Roblox** | [2027] Data Scientist - PhD Early Career - Safety | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) | Nov 16 |
+| **DoorDash** | Applied Scientist, Experimentation — New Graduate PhD | California, CA<br>San Francisco, CA<br>Seattle, WA<br>+1 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | Oct 17 |
 | **Jump Trading** | Campus Quantitative Researcher \| Trading Team PhD/Postdoc (Full-Time) | New York | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8209424) | Sep 22 |
 | **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | [Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) | Sep 3 |
 

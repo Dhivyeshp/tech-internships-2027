@@ -32,6 +32,21 @@
       "posted": "2026-12-16"
     },
     {
+      "key": "greenhouse:instacart:8488275",
+      "ats": "greenhouse",
+      "slug": "instacart",
+      "company": "Instacart",
+      "title": "Data Science PhD Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "United States - Remote"
+      ],
+      "url": "https://instacart.careers/job/?gh_jid=8488275",
+      "firstSeen": "2026-12-17",
+      "posted": "2026-12-16"
+    },
+    {
       "key": "greenhouse:instacart:8487902",
       "ats": "greenhouse",
       "slug": "instacart",
@@ -1271,6 +1286,24 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8292367",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-19"
+    },
+    {
+      "key": "greenhouse:doordashusa:8294468",
+      "ats": "greenhouse",
+      "slug": "doordashusa",
+      "company": "DoorDash",
+      "title": "Applied Scientist, Experimentation — New Graduate PhD",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "California, CA",
+        "San Francisco, CA",
+        "Seattle, WA",
+        "New York,NY"
+      ],
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+      "firstSeen": "2026-12-17",
+      "posted": "2026-10-17"
     },
     {
       "key": "greenhouse:spacex:8893406002",
@@ -2604,51 +2637,6 @@
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
       "firstSeen": "2026-11-24",
       "posted": "2026-08-25"
-    },
-    {
-      "key": "greenhouse:spacex:8724316002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Hawthorne, CA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-19"
-    },
-    {
-      "key": "greenhouse:spacex:8729121002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software (Starship)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Starbase, TX"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-19"
-    },
-    {
-      "key": "greenhouse:spacex:8730567002",
-      "ats": "greenhouse",
-      "slug": "spacex",
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Software (Application Software)",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Hawthorne, CA"
-      ],
-      "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-08-19"
     }
   ]
 }
