@@ -1,6 +1,51 @@
 {
   "listings": [
     {
+      "key": "greenhouse:anthropic:5446014008",
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "company": "Anthropic",
+      "title": "Associate Applied AI, Rotational Program",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "firstSeen": "2026-12-18",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "greenhouse:roblox:8347779",
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "company": "Roblox",
+      "title": "[2027] Analytics Data Product Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+      "firstSeen": "2026-12-18",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "greenhouse:twitch:8986120002",
+      "ats": "greenhouse",
+      "slug": "twitch",
+      "company": "Twitch",
+      "title": "Software Engineer I, Creator Monetization",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+      "firstSeen": "2026-12-18",
+      "posted": "2026-12-17"
+    },
+    {
       "key": "greenhouse:andurilindustries:5275839007",
       "ats": "greenhouse",
       "slug": "andurilindustries",
@@ -746,11 +791,10 @@
       "ats": "ashby",
       "slug": "notion",
       "company": "Notion",
-      "title": "Software Engineering Intern, Frontend (Summer 2027)",
+      "title": "Software Engineering Intern, Full Stack (Summer 2027)",
       "level": "intern",
       "category": "swe",
       "locations": [
-        "New York, New York",
         "San Francisco, California"
       ],
       "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
@@ -792,7 +836,7 @@
       "ats": "greenhouse",
       "slug": "waymo",
       "company": "Waymo",
-      "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
       "level": "intern",
       "category": "data",
       "locations": [
@@ -989,7 +1033,7 @@
       "ats": "greenhouse",
       "slug": "waymo",
       "company": "Waymo",
-      "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+      "title": "2027 Summer Intern, PhD, Research Scientist",
       "level": "intern",
       "category": "data",
       "locations": [
@@ -1671,21 +1715,6 @@
       "posted": "2026-10-05"
     },
     {
-      "key": "greenhouse:affirm:8008645003",
-      "ats": "greenhouse",
-      "slug": "affirm",
-      "company": "Affirm",
-      "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "San Francisco, California, United States"
-      ],
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-      "firstSeen": "2026-12-03",
-      "posted": "2026-10-02"
-    },
-    {
       "key": "greenhouse:affirm:8011590003",
       "ats": "greenhouse",
       "slug": "affirm",
@@ -2022,21 +2051,6 @@
       "posted": "2026-09-24"
     },
     {
-      "key": "greenhouse:scaleai:4736426005",
-      "ats": "greenhouse",
-      "slug": "scaleai",
-      "company": "Scale AI",
-      "title": "Software Engineer, Public Sector - New Grad",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-23"
-    },
-    {
       "key": "greenhouse:andurilindustries:5246141007",
       "ats": "greenhouse",
       "slug": "andurilindustries",
@@ -2048,21 +2062,6 @@
         "Costa Mesa, California, United States"
       ],
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-22"
-    },
-    {
-      "key": "greenhouse:jumptrading:8209424",
-      "ats": "greenhouse",
-      "slug": "jumptrading",
-      "company": "Jump Trading",
-      "title": "Campus Quantitative Researcher | Trading Team PhD/Postdoc (Full-Time)",
-      "level": "newgrad",
-      "category": "data",
-      "locations": [
-        "New York"
-      ],
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8209424",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-22"
     },
@@ -2079,21 +2078,6 @@
         "San Francisco, CA, USA"
       ],
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-22"
-    },
-    {
-      "key": "greenhouse:waymo:8223735",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "San Francisco, CA, USA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-22"
     },
@@ -2309,8 +2293,8 @@
       "level": "newgrad",
       "category": "product",
       "locations": [
-        "San Francisco, CA",
-        "New York, NY"
+        "New York City, NY",
+        "San Francisco, CA"
       ],
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8188161",
       "firstSeen": "2026-11-24",
@@ -2441,21 +2425,6 @@
       "posted": "2026-09-04"
     },
     {
-      "key": "greenhouse:scaleai:4730845005",
-      "ats": "greenhouse",
-      "slug": "scaleai",
-      "company": "Scale AI",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-04"
-    },
-    {
       "key": "greenhouse:doordashusa:8176863",
       "ats": "greenhouse",
       "slug": "doordashusa",
@@ -2464,8 +2433,8 @@
       "level": "intern",
       "category": "product",
       "locations": [
-        "San Francisco, CA",
-        "New York, NY"
+        "New York City, NY",
+        "San Francisco, CA"
       ],
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
       "firstSeen": "2026-11-24",
