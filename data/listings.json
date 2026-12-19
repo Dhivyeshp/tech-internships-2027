@@ -31,6 +31,81 @@
       "posted": "2026-12-18"
     },
     {
+      "key": "greenhouse:rubrik:8187334",
+      "ats": "greenhouse",
+      "slug": "rubrik",
+      "company": "Rubrik",
+      "title": "Software Engineering Intern, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+      "firstSeen": "2026-12-19",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "greenhouse:rubrik:8306434",
+      "ats": "greenhouse",
+      "slug": "rubrik",
+      "company": "Rubrik",
+      "title": "Product Management Strategy Intern (MBA), Summer 2027",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+      "firstSeen": "2026-12-19",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "greenhouse:rubrik:8306451",
+      "ats": "greenhouse",
+      "slug": "rubrik",
+      "company": "Rubrik",
+      "title": "Product Management Operations Intern (MBA), Summer 2027",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451",
+      "firstSeen": "2026-12-19",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "greenhouse:rubrik:8394140",
+      "ats": "greenhouse",
+      "slug": "rubrik",
+      "company": "Rubrik",
+      "title": "Product Management Intern (Identity Resilience), Summer 2027",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+      "firstSeen": "2026-12-19",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "greenhouse:twitch:8993679002",
+      "ats": "greenhouse",
+      "slug": "twitch",
+      "company": "Twitch",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
+      "firstSeen": "2026-12-19",
+      "posted": "2026-12-18"
+    },
+    {
       "key": "greenhouse:twitch:8986120002",
       "ats": "greenhouse",
       "slug": "twitch",
@@ -239,21 +314,6 @@
       ],
       "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698",
       "firstSeen": "2026-12-16",
-      "posted": "2026-12-09"
-    },
-    {
-      "key": "greenhouse:waymo:8465430",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Mountain View, California, United States"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-      "firstSeen": "2026-12-10",
       "posted": "2026-12-09"
     },
     {
@@ -589,21 +649,6 @@
       "posted": "2026-11-11"
     },
     {
-      "key": "greenhouse:andurilindustries:5270839007",
-      "ats": "greenhouse",
-      "slug": "andurilindustries",
-      "company": "Anduril",
-      "title": "2027 New Grad Information Security Engineer",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Costa Mesa, California, United States"
-      ],
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-10"
-    },
-    {
       "key": "ashby:notion:ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
       "ats": "ashby",
       "slug": "notion",
@@ -891,22 +936,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8332681",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-05"
-    },
-    {
-      "key": "greenhouse:figma:6241542004",
-      "ats": "greenhouse",
-      "slug": "figma",
-      "company": "Figma",
-      "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA",
-        "New York, NY"
-      ],
-      "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-04"
     },
     {
       "key": "lever:palantir:130ee501-bd22-4d44-b651-39581ef97743",
@@ -2314,21 +2343,6 @@
       "url": "https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-09"
-    },
-    {
-      "key": "greenhouse:coinbase:8168315",
-      "ats": "greenhouse",
-      "slug": "coinbase",
-      "company": "Coinbase",
-      "title": "Software Engineer Intern",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Hybrid - San Francisco, CA"
-      ],
-      "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-08"
     },
     {
       "key": "greenhouse:coinbase:8168322",
