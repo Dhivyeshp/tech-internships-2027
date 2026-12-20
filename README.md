@@ -12,7 +12,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**163** open roles at **30** companies (tracking 83) · last updated **December 19, 2026**
+**163** open roles at **30** companies (tracking 83) · last updated **December 20, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
@@ -166,7 +166,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations 🆕 | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | Dec 18 |
-| **Twitch** | Software Engineer I, Creator Monetization 🆕 | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | Dec 17 |
+| **Twitch** | Software Engineer I, Creator Monetization | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | Dec 17 |
 | **Roblox** | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | Dec 15 |
 | **Roblox** | [2027] Security Software Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | Dec 15 |
 | **Roblox** | [2027] Engine Software Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | Dec 15 |
