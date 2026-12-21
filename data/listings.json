@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:airbnb:8506861",
+      "ats": "greenhouse",
+      "slug": "airbnb",
+      "company": "Airbnb",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+      "firstSeen": "2026-12-21",
+      "posted": "2026-12-21"
+    },
+    {
       "key": "greenhouse:anthropic:5446014008",
       "ats": "greenhouse",
       "slug": "anthropic",
@@ -321,7 +336,7 @@
       "ats": "greenhouse",
       "slug": "waymo",
       "company": "Waymo",
-      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
       "level": "intern",
       "category": "data",
       "locations": [
@@ -1849,36 +1864,6 @@
       "posted": "2026-10-01"
     },
     {
-      "key": "greenhouse:stripe:8194283",
-      "ats": "greenhouse",
-      "slug": "stripe",
-      "company": "Stripe",
-      "title": "PhD Data Scientist, Intern",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "New York, Seattle, South San Francisco HQ"
-      ],
-      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
-    },
-    {
-      "key": "greenhouse:stripe:8194291",
-      "ats": "greenhouse",
-      "slug": "stripe",
-      "company": "Stripe",
-      "title": "Data Analyst, Intern",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "New York, Seattle, South San Francisco HQ"
-      ],
-      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-10-01"
-    },
-    {
       "key": "greenhouse:waymo:8243556",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -2223,19 +2208,18 @@
       "posted": "2026-09-14"
     },
     {
-      "key": "greenhouse:robinhood:8142961",
+      "key": "greenhouse:waymo:8193731",
       "ats": "greenhouse",
-      "slug": "robinhood",
-      "company": "Robinhood",
-      "title": "Software Engineering Intern, Android (Summer 2027)",
+      "slug": "waymo",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer",
       "level": "intern",
       "category": "swe",
       "locations": [
-        "Menlo Park, CA",
-        "New York, NY"
+        "San Francisco, California"
       ],
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
-      "firstSeen": "2026-12-15",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+      "firstSeen": "2026-12-21",
       "posted": "2026-09-14"
     },
     {
@@ -2371,21 +2355,6 @@
         "Hybrid - San Francisco, CA"
       ],
       "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-08"
-    },
-    {
-      "key": "greenhouse:coinbase:8175471",
-      "ats": "greenhouse",
-      "slug": "coinbase",
-      "company": "Coinbase",
-      "title": "Analytics Engineer Intern",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "Hybrid - New York, NY"
-      ],
-      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-08"
     },
