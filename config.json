@@ -3,7 +3,8 @@
     "maxAgeDays": 120,
     "newBadgeDays": 3,
     "excludeTitlePatterns": ["\\b20(1\\d|2[0-5])\\b", "summer 2026", "spring 2026", "high school"],
-    "locations": "us-remote"
+    "locations": "us-remote",
+    "notifyLevels": ["intern"]
   },
   "companies": [
     { "name": "Affirm", "ats": "greenhouse", "slug": "affirm" },

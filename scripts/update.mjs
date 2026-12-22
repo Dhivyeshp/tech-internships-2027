@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Daily updater: fetch postings -> filter -> merge with saved state -> regenerate README.
+// Updater (runs every 30 minutes): fetch postings -> filter -> merge with saved state -> regenerate README.
 //
 //   node scripts/update.mjs            # update data/listings.json and README.md
 //   node scripts/update.mjs --dry-run  # fetch and report, write nothing
@@ -208,7 +208,7 @@ function render(listings, { now, newBadgeDays, companyCount }) {
   for (const s of sections) {
     out.push(`## ${s.heading}`, '');
     if (s.rows.length === 0) {
-      out.push('_No open roles right now. Check back tomorrow._', '');
+      out.push('_No open roles right now. Check back soon._', '');
       continue;
     }
     out.push('| Company | Role | Location | Apply | Posted |', '|---|---|---|:---:|---|');

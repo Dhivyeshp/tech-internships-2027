@@ -6,6 +6,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "update": "node scripts/update.mjs",
-    "check": "node scripts/update.mjs --dry-run"
+    "check": "node scripts/update.mjs --dry-run",
+    "notify": "node scripts/notify.mjs"
   }
 }

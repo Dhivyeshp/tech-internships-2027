@@ -2,7 +2,8 @@ name: Update listings
 
 on:
   schedule:
-    - cron: '0 13 * * *' # every day at 13:00 UTC
+    # Every 30 minutes. Off the hour, because GitHub delays or drops jobs at busy times.
+    - cron: '13,43 * * * *'
   workflow_dispatch: # allows a manual run from the Actions tab
 
 permissions:
@@ -18,6 +19,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # latest commit, so a queued run doesn't repeat alerts
 
       - uses: actions/setup-node@v4
         with:
@@ -26,14 +29,28 @@ jobs:
       - name: Fetch postings and rebuild README
         run: node scripts/update.mjs
 
+      - name: Send Discord alerts
+        id: notify
+        continue-on-error: true # still save the listings if Discord is down
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/notify.mjs
+
       - name: Commit changes
         run: |
-          if git diff --quiet -- README.md data/listings.json; then
-            echo "No changes today."
+          git add README.md data
+          if git diff --cached --quiet; then
+            echo "No changes this time."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md data/listings.json
           git commit -m "Update listings $(date -u +%Y-%m-%d)"
+          git pull --rebase
           git push
+
+      - name: Report failed alerts
+        if: steps.notify.outcome == 'failure'
+        run: |
+          echo "::error::Discord alerts failed. Unsent roles will be retried on the next run."
+          exit 1
