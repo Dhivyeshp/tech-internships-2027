@@ -1,6 +1,6 @@
 # Tech Internships & New Grad Roles 2027
 
-A free list of **internships** and **new grad / entry-level** roles in software engineering, data/ML/AI, and product/design, across the **US and remote**. It updates itself **every day**: new postings show up automatically, and closed or stale ones disappear.
+A free list of **internships** and **new grad / entry-level** roles in software engineering, data/ML/AI, and product/design, across the **US and remote**. It updates itself **about every 30 minutes**: new postings show up automatically, and closed or stale ones disappear.
 
 Every link goes straight to the company's own application page. No sign-ups, no middlemen.
 
@@ -368,11 +368,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 ## How it works
 
-Every day a GitHub Action runs [`scripts/update.mjs`](scripts/update.mjs). It:
+About every 30 minutes a GitHub Action runs [`scripts/update.mjs`](scripts/update.mjs). It:
 
 1. Pulls open jobs from the public job board APIs (Greenhouse, Lever, Ashby) of every company in [`config.json`](config.json). No API keys needed.
 2. Keeps only internship / new grad roles in software, data/ML/AI, or product/design, located in the US or remote.
-3. Merges them with yesterday's list in [`data/listings.json`](data/listings.json): adds new roles, removes ones that were closed, and drops anything older than 120 days. If a company's board can't be reached that day, its roles are kept as they were.
+3. Merges them with the previous list in [`data/listings.json`](data/listings.json): adds new roles, removes ones that were closed, and drops anything older than 120 days. If a company's board can't be reached, its roles are kept as they were.
 4. Rewrites the tables above and commits the change.
 
 ## Add a company
@@ -402,7 +402,9 @@ node scripts/update.mjs --dry-run   # fetch and print counts, change nothing
 node scripts/update.mjs             # update data/listings.json and this README
 ```
 
-**Daily automation.** The workflow lives in [`.github/workflows/update-listings.yml`](.github/workflows/update-listings.yml). It runs once a day (13:00 UTC, about 7–8am Central) and can also be started by hand from the **Actions** tab → **Update listings** → **Run workflow**. For it to push its commits, go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions** (only needed if the run fails with a 403 on push). If GitHub ever pauses the schedule (it does this for repos with no activity for 60 days), re-enable it from the Actions tab.
+**Automation.** The workflow lives in [`.github/workflows/update-listings.yml`](.github/workflows/update-listings.yml). It runs about every 30 minutes (GitHub sometimes starts scheduled runs late) and can also be started by hand from the **Actions** tab → **Update listings** → **Run workflow**. For it to push its commits, go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions** (only needed if the run fails with a 403 on push). If GitHub ever pauses the schedule (it does this for repos with no activity for 60 days), re-enable it from the Actions tab.
+
+**Discord alerts (optional).** [`scripts/notify.mjs`](scripts/notify.mjs) posts each new role to a Discord channel once. In Discord, open the channel's **Edit Channel → Integrations → Webhooks**, create a webhook and copy its URL. In GitHub, go to **Settings → Secrets and variables → Actions → New repository secret** and save it as `DISCORD_WEBHOOK_URL`. Never commit the URL: anyone who has it can post to the channel. The first run only sends a confirmation; alerts start with the next new role. Sent roles are remembered in `data/notified.json`.
 
 **Tuning** (all in `config.json` → `settings`):
 
@@ -412,6 +414,7 @@ node scripts/update.mjs             # update data/listings.json and this README
 | `newBadgeDays` | How recent a role must be to get 🆕 (default 3) |
 | `excludeTitlePatterns` | Regexes; matching titles are skipped (e.g. past seasons like `summer 2026`) |
 | `locations` | `us-remote` (default) or `anywhere` |
+| `notifyLevels` | Which roles get a Discord alert: `intern`, `newgrad` or both (default `["intern"]`) |
 
 Which titles count as intern/new grad and which count as SWE, data, or product is decided in [`scripts/classify.mjs`](scripts/classify.mjs).
 
