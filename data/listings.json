@@ -16,6 +16,146 @@
       "posted": "2026-12-21"
     },
     {
+      "key": "greenhouse:kodiak:4560162009",
+      "ats": "greenhouse",
+      "slug": "kodiak",
+      "company": "Kodiak Robotics",
+      "title": "Software Internships - General Application",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290811007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "AME Intern - Logistics Engineering",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Phoenix, AZ"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:motional:8238532003",
+      "ats": "greenhouse",
+      "slug": "motional",
+      "company": "Motional",
+      "title": "2027 Research Engineering Intern – PhD – Behaviors",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Boston, Massachusetts, United States",
+        "Pittsburgh, Pennsylvania, United States"
+      ],
+      "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:motional:8238599003",
+      "ats": "greenhouse",
+      "slug": "motional",
+      "company": "Motional",
+      "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Pittsburgh, Pennsylvania, United States"
+      ],
+      "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:motional:8240164003",
+      "ats": "greenhouse",
+      "slug": "motional",
+      "company": "Motional",
+      "title": "2027 Research Engineering Intern – PhD – Actions (Motion Planning)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Boston, Massachusetts, United States",
+        "Pittsburgh, Pennsylvania, United States"
+      ],
+      "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:motional:8240616003",
+      "ats": "greenhouse",
+      "slug": "motional",
+      "company": "Motional",
+      "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Boston, Massachusetts, United States",
+        "Pittsburgh, Pennsylvania, United States"
+      ],
+      "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:motional:8240747003",
+      "ats": "greenhouse",
+      "slug": "motional",
+      "company": "Motional",
+      "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Boston, Massachusetts, United States",
+        "Pittsburgh, Pennsylvania, United States"
+      ],
+      "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:motional:8241034003",
+      "ats": "greenhouse",
+      "slug": "motional",
+      "company": "Motional",
+      "title": "2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Boston, Massachusetts, United States",
+        "Pittsburgh, Pennsylvania, United States"
+      ],
+      "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "key": "greenhouse:oscar:8484120",
+      "ats": "greenhouse",
+      "slug": "oscar",
+      "company": "Oscar Health",
+      "title": "Product Design Intern",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
       "key": "greenhouse:anthropic:5446014008",
       "ats": "greenhouse",
       "slug": "anthropic",
@@ -28,6 +168,21 @@
       ],
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
       "firstSeen": "2026-12-18",
+      "posted": "2026-12-18"
+    },
+    {
+      "key": "ashby:pika:07a2b29b-2b3e-49ab-8faf-83a63b796153",
+      "ats": "ashby",
+      "slug": "pika",
+      "company": "Pika",
+      "title": "Growth Analytics Intern, Applied AI",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Palo Alto HQ"
+      ],
+      "url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
+      "firstSeen": "2026-12-22",
       "posted": "2026-12-18"
     },
     {
@@ -106,6 +261,22 @@
       "posted": "2026-12-18"
     },
     {
+      "key": "greenhouse:tanium:8176472",
+      "ats": "greenhouse",
+      "slug": "tanium",
+      "company": "Tanium",
+      "title": "AI Data Scientist Intern - Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Durham, NC (Hybrid)",
+        "Emeryville, CA (Hybrid)"
+      ],
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-18"
+    },
+    {
       "key": "greenhouse:twitch:8993679002",
       "ats": "greenhouse",
       "slug": "twitch",
@@ -119,6 +290,66 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
       "firstSeen": "2026-12-19",
       "posted": "2026-12-18"
+    },
+    {
+      "key": "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "ats": "ashby",
+      "slug": "handshake",
+      "company": "Handshake",
+      "title": "Software Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-17"
+    },
+    {
+      "key": "greenhouse:planetlabs:8458485",
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "company": "Planet",
+      "title": "Intern, Geometric Software Engineer",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-17"
+    },
+    {
+      "key": "greenhouse:planetlabs:8458821",
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "company": "Planet",
+      "title": "Intern, Edge AI",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-17"
+    },
+    {
+      "key": "greenhouse:planetlabs:8496900",
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "company": "Planet",
+      "title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-17"
     },
     {
       "key": "greenhouse:twitch:8986120002",
@@ -167,6 +398,36 @@
       "posted": "2026-12-16"
     },
     {
+      "key": "greenhouse:figureai:4736955006",
+      "ats": "greenhouse",
+      "slug": "figureai",
+      "company": "Figure AI",
+      "title": "Developer Productivity Intern [Summer 2027]",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-16"
+    },
+    {
+      "key": "greenhouse:figureai:4736969006",
+      "ats": "greenhouse",
+      "slug": "figureai",
+      "company": "Figure AI",
+      "title": "Embedded Software Engineering Intern [Summer 2027]",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-16"
+    },
+    {
       "key": "greenhouse:instacart:8488275",
       "ats": "greenhouse",
       "slug": "instacart",
@@ -179,6 +440,52 @@
       ],
       "url": "https://instacart.careers/job/?gh_jid=8488275",
       "firstSeen": "2026-12-17",
+      "posted": "2026-12-16"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290760007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, IT Applications Engineering, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-16"
+    },
+    {
+      "key": "greenhouse:planetlabs:8458657",
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "company": "Planet",
+      "title": "Intern, Machine Learning & AI",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-16"
+    },
+    {
+      "key": "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "ats": "ashby",
+      "slug": "quora",
+      "company": "Quora",
+      "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "Remote - Multiple Locations",
+        "United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "firstSeen": "2026-12-22",
       "posted": "2026-12-16"
     },
     {
@@ -209,6 +516,21 @@
       ],
       "url": "https://instacart.careers/job/?gh_jid=8487972",
       "firstSeen": "2026-12-16",
+      "posted": "2026-12-15"
+    },
+    {
+      "key": "greenhouse:oscar:8484122",
+      "ats": "greenhouse",
+      "slug": "oscar",
+      "company": "Oscar Health",
+      "title": "Technical Product Manager Intern",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+      "firstSeen": "2026-12-22",
       "posted": "2026-12-15"
     },
     {
@@ -272,6 +594,21 @@
       "posted": "2026-12-15"
     },
     {
+      "key": "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Wireless Software Engineer Intern - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-14"
+    },
+    {
       "key": "greenhouse:pinterest:8443069",
       "ats": "greenhouse",
       "slug": "pinterest",
@@ -287,6 +624,36 @@
       "posted": "2026-12-12"
     },
     {
+      "key": "greenhouse:lucidmotors:5290782007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-11"
+    },
+    {
+      "key": "greenhouse:planetlabs:8448489",
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "company": "Planet",
+      "title": "Intern, Software Engineer - Enterprise AI",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-11"
+    },
+    {
       "key": "greenhouse:roblox:8379556",
       "ats": "greenhouse",
       "slug": "roblox",
@@ -299,6 +666,21 @@
       ],
       "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
       "firstSeen": "2026-12-11",
+      "posted": "2026-12-11"
+    },
+    {
+      "key": "greenhouse:rocketlab:8232634003",
+      "ats": "greenhouse",
+      "slug": "rocketlab",
+      "company": "Rocket Lab",
+      "title": "Flight Software Intern Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Long Beach, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
+      "firstSeen": "2026-12-22",
       "posted": "2026-12-11"
     },
     {
@@ -317,6 +699,36 @@
       "posted": "2026-12-11"
     },
     {
+      "key": "greenhouse:icapitalnetwork:8958792002",
+      "ats": "greenhouse",
+      "slug": "icapitalnetwork",
+      "company": "iCapital",
+      "title": "AI - Summer 2027 Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-09"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290774007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, IT Salesforce Engineering, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-09"
+    },
+    {
       "key": "greenhouse:robinhood:8469698",
       "ats": "greenhouse",
       "slug": "robinhood",
@@ -330,6 +742,111 @@
       "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698",
       "firstSeen": "2026-12-16",
       "posted": "2026-12-09"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290776007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, IT AI Engineering, Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290803007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, AI Strategy and Governance, Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290807007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, AI Strategy and Value Realization, Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5321001007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Supplier Industrialization Engineer, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Southfield, MI"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
+    },
+    {
+      "key": "greenhouse:planetlabs:8458771",
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "company": "Planet",
+      "title": "Intern, Engineering Program Management",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
+    },
+    {
+      "key": "greenhouse:relativity:8975125002",
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "company": "Relativity Space",
+      "title": "Infrastructure Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Stennis Space Center, Mississippi, United States"
+      ],
+      "url": "https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
+    },
+    {
+      "key": "greenhouse:rocketlab:7785980003",
+      "ats": "greenhouse",
+      "slug": "rocketlab",
+      "company": "Rocket Lab",
+      "title": "Flight Software Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Littleton, CO"
+      ],
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-08"
     },
     {
       "key": "greenhouse:waymo:8464008",
@@ -374,6 +891,36 @@
       ],
       "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
       "firstSeen": "2026-12-08",
+      "posted": "2026-12-07"
+    },
+    {
+      "key": "greenhouse:icapitalnetwork:8958678002",
+      "ats": "greenhouse",
+      "slug": "icapitalnetwork",
+      "company": "iCapital",
+      "title": "Platform Infrastructure - Summer 2027 Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-07"
+    },
+    {
+      "key": "greenhouse:icapitalnetwork:8958773002",
+      "ats": "greenhouse",
+      "slug": "icapitalnetwork",
+      "company": "iCapital",
+      "title": "Data Governance, Engineering and Analytics - Summer 2027 Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002",
+      "firstSeen": "2026-12-22",
       "posted": "2026-12-07"
     },
     {
@@ -423,6 +970,24 @@
       "posted": "2026-12-04"
     },
     {
+      "key": "greenhouse:tanium:8181019",
+      "ats": "greenhouse",
+      "slug": "tanium",
+      "company": "Tanium",
+      "title": "Product Management Intern – Summer 2027",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "Addison, TX (Hybrid)",
+        "Bellevue, WA (Hybrid)",
+        "Durham, NC (Hybrid)",
+        "Walnut Creek, CA (Hybrid)"
+      ],
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-04"
+    },
+    {
       "key": "greenhouse:twitch:8971865002",
       "ats": "greenhouse",
       "slug": "twitch",
@@ -436,6 +1001,36 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
       "firstSeen": "2026-12-04",
       "posted": "2026-12-04"
+    },
+    {
+      "key": "greenhouse:relativity:8969954002",
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "company": "Relativity Space",
+      "title": "Software Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Long Beach, California, United States"
+      ],
+      "url": "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-03"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290758007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, IT Infrastructure, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-01"
     },
     {
       "key": "greenhouse:robinhood:8406644",
@@ -468,6 +1063,21 @@
       "posted": "2026-12-01"
     },
     {
+      "key": "ashby:skydio:ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-01"
+    },
+    {
       "key": "greenhouse:verkada:5298961007",
       "ats": "greenhouse",
       "slug": "verkada",
@@ -481,6 +1091,21 @@
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
       "firstSeen": "2026-12-02",
       "posted": "2026-12-01"
+    },
+    {
+      "key": "greenhouse:axon:7822062003",
+      "ats": "greenhouse",
+      "slug": "axon",
+      "company": "Axon",
+      "title": "Technical Software Support Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Scottsdale, Arizona, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7822062003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-30"
     },
     {
       "key": "greenhouse:waymo:8418200",
@@ -529,6 +1154,194 @@
       "posted": "2026-11-25"
     },
     {
+      "key": "greenhouse:sambanovasystems:6270729004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Compiler Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271183004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "AI Performance Engineer Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271200004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Post-Silicon Validation Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271289004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "ML Infrastructure Engineer Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271308004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Design Verification Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271345004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "DFT Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271352004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Cloud Platform Engineer Intern (San Jose)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6271395004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Machine Learning Engineer Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-25"
+    },
+    {
+      "key": "greenhouse:relativity:8957620002",
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "company": "Relativity Space",
+      "title": "New Grad 2027 - Aerodynamics Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Long Beach, California, United States"
+      ],
+      "url": "https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-24"
+    },
+    {
+      "key": "greenhouse:relativity:8960741002",
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "company": "Relativity Space",
+      "title": "New Grad 2027 - NDE Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Long Beach, California, United States"
+      ],
+      "url": "https://boards.greenhouse.io/relativity/jobs/8960741002?gh_jid=8960741002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-24"
+    },
+    {
+      "key": "greenhouse:relativity:8960850002",
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "company": "Relativity Space",
+      "title": "New Grad 2027 - Certification Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Long Beach, California, United States"
+      ],
+      "url": "https://boards.greenhouse.io/relativity/jobs/8960850002?gh_jid=8960850002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-24"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6270727004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Runtime Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-24"
+    },
+    {
       "key": "ashby:snowflake:322b82f6-4b18-4f86-ae34-007f55c4bdbf",
       "ats": "ashby",
       "slug": "snowflake",
@@ -544,6 +1357,81 @@
       "posted": "2026-11-24"
     },
     {
+      "key": "ashby:benchling:96370d1b-d35e-446b-8e26-dce088860099",
+      "ats": "ashby",
+      "slug": "benchling",
+      "company": "Benchling",
+      "title": "Software Engineer, Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-23"
+    },
+    {
+      "key": "greenhouse:oscar:8407472",
+      "ats": "greenhouse",
+      "slug": "oscar",
+      "company": "Oscar Health",
+      "title": "Software Engineering Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8407472",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-23"
+    },
+    {
+      "key": "greenhouse:icapitalnetwork:8944694002",
+      "ats": "greenhouse",
+      "slug": "icapitalnetwork",
+      "company": "iCapital",
+      "title": "Product Management - Summer 2027 Intern",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-20"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290921007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Infotainment Software, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-20"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290923007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, AI/ML, Vehicle Infotainment, Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-20"
+    },
+    {
       "key": "lever:zoox:1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
       "ats": "lever",
       "slug": "zoox",
@@ -557,6 +1445,127 @@
       "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
       "firstSeen": "2026-11-25",
       "posted": "2026-11-20"
+    },
+    {
+      "key": "greenhouse:formlabs:8402093",
+      "ats": "greenhouse",
+      "slug": "formlabs",
+      "company": "Formlabs",
+      "title": "Embedded Software Engineer - Entry Level",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Boston, MA"
+      ],
+      "url": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290904007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Embedded Software, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290911007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Software Engineer, SDET, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290915007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Simulation & Virtualization Engineer, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290925007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Software QA Engineer, Infotainment, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "greenhouse:lucidmotors:5290947007",
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "company": "Lucid",
+      "title": "Intern, Motor Control Software Development and Validation Engineer, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Newark, CA"
+      ],
+      "url": "https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "greenhouse:sigmacomputing:8208914003",
+      "ats": "greenhouse",
+      "slug": "sigmacomputing",
+      "company": "Sigma Computing",
+      "title": "Product Design Graduate Intern (Summer 2027)",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8208914003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-19"
+    },
+    {
+      "key": "ashby:crusoe:8d1d162e-7bed-44fb-aff8-6af75b62937b",
+      "ats": "ashby",
+      "slug": "crusoe",
+      "company": "Crusoe",
+      "title": "AI Applied Research PhD Intern, Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA - US",
+        "Sunnyvale, CA - US"
+      ],
+      "url": "https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-18"
     },
     {
       "key": "greenhouse:twitch:8949388002",
@@ -586,6 +1595,21 @@
       ],
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
       "firstSeen": "2026-11-24",
+      "posted": "2026-11-17"
+    },
+    {
+      "key": "greenhouse:relativity:8949325002",
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "company": "Relativity Space",
+      "title": "Software Engineer I (Factory Platform)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Long Beach, California, United States"
+      ],
+      "url": "https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002",
+      "firstSeen": "2026-12-22",
       "posted": "2026-11-17"
     },
     {
@@ -649,6 +1673,81 @@
       "posted": "2026-11-12"
     },
     {
+      "key": "greenhouse:astranis:4704569006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Embedded Software Developer, Network/Payload Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704569006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-11"
+    },
+    {
+      "key": "greenhouse:riotgames:8356525",
+      "ats": "greenhouse",
+      "slug": "riotgames",
+      "company": "Riot Games",
+      "title": "Technical Game Design Intern - Summer 2027",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "Los Angeles, USA"
+      ],
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-11"
+    },
+    {
+      "key": "greenhouse:riotgames:8356716",
+      "ats": "greenhouse",
+      "slug": "riotgames",
+      "company": "Riot Games",
+      "title": "Data Engineering Intern - Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Los Angeles, USA"
+      ],
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-11"
+    },
+    {
+      "key": "greenhouse:riotgames:8356771",
+      "ats": "greenhouse",
+      "slug": "riotgames",
+      "company": "Riot Games",
+      "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Los Angeles, USA"
+      ],
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-11"
+    },
+    {
+      "key": "greenhouse:riotgames:8356789",
+      "ats": "greenhouse",
+      "slug": "riotgames",
+      "company": "Riot Games",
+      "title": "Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Los Angeles, USA"
+      ],
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-11"
+    },
+    {
       "key": "greenhouse:twitch:8934067002",
       "ats": "greenhouse",
       "slug": "twitch",
@@ -694,6 +1793,51 @@
       "posted": "2026-11-10"
     },
     {
+      "key": "ashby:skydio:add7fd86-78e6-483e-98cd-cdfc1029fded",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-10"
+    },
+    {
+      "key": "ashby:skydio:c85af510-9fe4-4167-a914-c3ab344bef03",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Middleware Software Engineer Intern - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-10"
+    },
+    {
+      "key": "greenhouse:epicgames:6251540004",
+      "ats": "greenhouse",
+      "slug": "epicgames",
+      "company": "Epic Games",
+      "title": "AI Programmer Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Cary,North Carolina,United States"
+      ],
+      "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-09"
+    },
+    {
       "key": "lever:zoox:0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
       "ats": "lever",
       "slug": "zoox",
@@ -707,6 +1851,21 @@
       "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-07"
+    },
+    {
+      "key": "greenhouse:astranis:4704571006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Embedded Software Developer, Network/Payload Intern (Winter 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704571006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-06"
     },
     {
       "key": "greenhouse:duolingo:8928712002",
@@ -862,6 +2021,36 @@
       "posted": "2026-11-06"
     },
     {
+      "key": "ashby:skydio:1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "UX Product Design Intern",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-06"
+    },
+    {
+      "key": "greenhouse:vardaspace:8198267003",
+      "ats": "greenhouse",
+      "slug": "vardaspace",
+      "company": "Varda",
+      "title": "Site Reliability Internship - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "El Segundo, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-06"
+    },
+    {
       "key": "greenhouse:waymo:8350832",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -935,6 +2124,21 @@
       ],
       "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
       "firstSeen": "2026-11-24",
+      "posted": "2026-11-05"
+    },
+    {
+      "key": "greenhouse:rocketlab:8196889003",
+      "ats": "greenhouse",
+      "slug": "rocketlab",
+      "company": "Rocket Lab",
+      "title": "Business Development Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Littleton, CO"
+      ],
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8196889003",
+      "firstSeen": "2026-12-22",
       "posted": "2026-11-05"
     },
     {
@@ -1028,6 +2232,37 @@
       "posted": "2026-11-04"
     },
     {
+      "key": "greenhouse:sambanovasystems:6240725004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Machine Learning Engineer - New Grad",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-03"
+    },
+    {
+      "key": "greenhouse:smartsheet:8347710",
+      "ats": "greenhouse",
+      "slug": "smartsheet",
+      "company": "Smartsheet",
+      "title": "Software Engineer I (Remote Eligible)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "-REMOTE, USA-"
+      ],
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-11-02"
+    },
+    {
       "key": "greenhouse:verkada:5280545007",
       "ats": "greenhouse",
       "slug": "verkada",
@@ -1041,6 +2276,21 @@
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
       "firstSeen": "2026-11-24",
       "posted": "2026-11-02"
+    },
+    {
+      "key": "ashby:handshake:c2cea12b-4dba-4782-ac2d-279c6865a4b7",
+      "ats": "ashby",
+      "slug": "handshake",
+      "company": "Handshake",
+      "title": "Software Engineer I, Promotions",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/handshake/c2cea12b-4dba-4782-ac2d-279c6865a4b7",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-30"
     },
     {
       "key": "greenhouse:stripe:8328662",
@@ -1149,6 +2399,175 @@
       "posted": "2026-10-29"
     },
     {
+      "key": "greenhouse:formlabs:8331440",
+      "ats": "greenhouse",
+      "slug": "formlabs",
+      "company": "Formlabs",
+      "title": "3D Print Optimization Engineer - June 2027 New Grads",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Boston, MA"
+      ],
+      "url": "https://careers.formlabs.com/job/8331440/apply/?gh_jid=8331440",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-28"
+    },
+    {
+      "key": "greenhouse:formlabs:8331442",
+      "ats": "greenhouse",
+      "slug": "formlabs",
+      "company": "Formlabs",
+      "title": "3D Print Optimization Engineer - June 2027 New Grads",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "url": "https://careers.formlabs.com/job/8331442/apply/?gh_jid=8331442",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-28"
+    },
+    {
+      "key": "greenhouse:rocketlab:8055821003",
+      "ats": "greenhouse",
+      "slug": "rocketlab",
+      "company": "Rocket Lab",
+      "title": "Harness Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Long Beach, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8055821003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-28"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6224835004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Compiler Engineer - New Grad",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-27"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6224843004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Runtime Engineer - New Grad",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-27"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6224938004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "ML Infrastructure Engineer - New Grad",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-27"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6224940004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Cloud Platform Engineer - New Grad",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-27"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6236595004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Design Verification Engineer, New Grad",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-27"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6236619004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "Post-Silicon Validation Engineer, New Grad",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-27"
+    },
+    {
+      "key": "lever:cfsenergy:12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
+      "ats": "lever",
+      "slug": "cfsenergy",
+      "company": "Commonwealth Fusion",
+      "title": "Intern - Cryogenics Engineer - Spring 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Devens, MA"
+      ],
+      "url": "https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-26"
+    },
+    {
+      "key": "lever:cfsenergy:3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
+      "ats": "lever",
+      "slug": "cfsenergy",
+      "company": "Commonwealth Fusion",
+      "title": "Intern - EHS Engineer - Spring or Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Devens, MA"
+      ],
+      "url": "https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-26"
+    },
+    {
       "key": "greenhouse:twitch:8917377002",
       "ats": "greenhouse",
       "slug": "twitch",
@@ -1162,6 +2581,51 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8917377002",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-26"
+    },
+    {
+      "key": "ashby:skydio:d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Autonomy Engineer Intern, 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-25"
+    },
+    {
+      "key": "ashby:skydio:f1a72f5b-6157-47c1-8de9-379a32c7419f",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-25"
+    },
+    {
+      "key": "ashby:skydio:fe26fdf8-15b2-44e6-8e43-ace13431453c",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "PhD Autonomy Engineer Intern, 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-25"
     },
     {
       "key": "greenhouse:waymo:8304574",
@@ -1221,6 +2685,21 @@
       ],
       "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
       "firstSeen": "2026-11-24",
+      "posted": "2026-10-22"
+    },
+    {
+      "key": "ashby:skydio:89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Frontend Software Engineer Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+      "firstSeen": "2026-12-22",
       "posted": "2026-10-22"
     },
     {
@@ -1298,6 +2777,85 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8906750002",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-21"
+    },
+    {
+      "key": "ashby:quora:5494e6a1-a973-46af-b9f3-57208eb91b52",
+      "ats": "ashby",
+      "slug": "quora",
+      "company": "Quora",
+      "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Remote - Multiple Locations",
+        "United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-20"
+    },
+    {
+      "key": "greenhouse:sambanovasystems:6224936004",
+      "ats": "greenhouse",
+      "slug": "sambanovasystems",
+      "company": "SambaNova",
+      "title": "AI Performance Engineer - New Grad",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "Austin, Texas, United States",
+        "San Jose, California, United States"
+      ],
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224936004",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-20"
+    },
+    {
+      "key": "ashby:skydio:8a237302-3fe8-4403-b32b-7690f333ba52",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Mobile Software Engineer Intern - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-20"
+    },
+    {
+      "key": "greenhouse:braze:8301086",
+      "ats": "greenhouse",
+      "slug": "braze",
+      "company": "Braze",
+      "title": "Intern, Software Engineering",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "New York City"
+      ],
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8301086",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-19"
+    },
+    {
+      "key": "ashby:nubank:3835ec58-5e5a-4bd4-a076-4a8f89490011",
+      "ats": "ashby",
+      "slug": "nubank",
+      "company": "Nubank",
+      "title": "Nu AI Core Summer PhD Research Internship",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Palo Alto",
+        "Virginia",
+        "Miami"
+      ],
+      "url": "https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-19"
     },
     {
       "key": "lever:palantir:90329118-d9b7-4b96-acdf-13377e3196ac",
@@ -1425,6 +2983,21 @@
       "posted": "2026-10-15"
     },
     {
+      "key": "lever:hive:d5b22ed0-fdd2-4be1-8e6c-b6d734c17986",
+      "ats": "lever",
+      "slug": "hive",
+      "company": "Hive",
+      "title": "Associate Product Manager, Deploy Models",
+      "level": "newgrad",
+      "category": "product",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://jobs.lever.co/hive/d5b22ed0-fdd2-4be1-8e6c-b6d734c17986",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-15"
+    },
+    {
       "key": "greenhouse:point72:8885299002",
       "ats": "greenhouse",
       "slug": "point72",
@@ -1500,6 +3073,21 @@
       "posted": "2026-10-13"
     },
     {
+      "key": "ashby:skydio:79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Software Engineer Intern - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-13"
+    },
+    {
       "key": "greenhouse:waymo:8279620",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -1513,6 +3101,36 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-13"
+    },
+    {
+      "key": "greenhouse:wing:8872473002",
+      "ats": "greenhouse",
+      "slug": "wing",
+      "company": "Wing",
+      "title": "Aerodynamics Engineering Intern, Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Palo Alto, California"
+      ],
+      "url": "https://wing.com/careers/8872473002?gh_jid=8872473002",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-13"
+    },
+    {
+      "key": "greenhouse:goatgroup:4741495005",
+      "ats": "greenhouse",
+      "slug": "goatgroup",
+      "company": "GOAT",
+      "title": "Marketing Engineer I",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Remote US"
+      ],
+      "url": "https://job-boards.greenhouse.io/goatgroup/jobs/4741495005",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-12"
     },
     {
       "key": "ashby:hex:f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
@@ -1589,6 +3207,21 @@
       ],
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002",
       "firstSeen": "2026-11-24",
+      "posted": "2026-10-09"
+    },
+    {
+      "key": "greenhouse:flyzipline:8020865003",
+      "ats": "greenhouse",
+      "slug": "flyzipline",
+      "company": "Zipline",
+      "title": "Firmware Engineer Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "South San Francisco, California, USA"
+      ],
+      "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+      "firstSeen": "2026-12-22",
       "posted": "2026-10-09"
     },
     {
@@ -1683,6 +3316,21 @@
       "posted": "2026-10-08"
     },
     {
+      "key": "greenhouse:sigmacomputing:8015269003",
+      "ats": "greenhouse",
+      "slug": "sigmacomputing",
+      "company": "Sigma Computing",
+      "title": "AI/ML PhD Intern (Summer 2027)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "New York, New York"
+      ],
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-07"
+    },
+    {
       "key": "greenhouse:affirm:8008649003",
       "ats": "greenhouse",
       "slug": "affirm",
@@ -1728,6 +3376,51 @@
       "posted": "2026-10-06"
     },
     {
+      "key": "greenhouse:purestorage:8249749",
+      "ats": "greenhouse",
+      "slug": "purestorage",
+      "company": "Pure Storage",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Santa Clara, California"
+      ],
+      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-06"
+    },
+    {
+      "key": "greenhouse:sigmacomputing:7861424003",
+      "ats": "greenhouse",
+      "slug": "sigmacomputing",
+      "company": "Sigma Computing",
+      "title": "AI/ML PhD Intern (Summer 2027)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-06"
+    },
+    {
+      "key": "lever:belvederetrading:337314ee-4de5-4b96-a419-1b9287a7df68",
+      "ats": "lever",
+      "slug": "belvederetrading",
+      "company": "Belvedere Trading",
+      "title": "Quantitative Researcher - Entry Level 2027",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "Chicago, Illinois"
+      ],
+      "url": "https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-05"
+    },
+    {
       "key": "greenhouse:figma:6207801004",
       "ats": "greenhouse",
       "slug": "figma",
@@ -1741,6 +3434,21 @@
       ],
       "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
       "firstSeen": "2026-11-24",
+      "posted": "2026-10-05"
+    },
+    {
+      "key": "greenhouse:wehrtyou:8257369",
+      "ats": "greenhouse",
+      "slug": "wehrtyou",
+      "company": "Hudson River Trading",
+      "title": "Data Scientist Intern - 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "New York, NY, United States"
+      ],
+      "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
+      "firstSeen": "2026-12-22",
       "posted": "2026-10-05"
     },
     {
@@ -1864,6 +3572,36 @@
       "posted": "2026-10-01"
     },
     {
+      "key": "greenhouse:vardaspace:8010159003",
+      "ats": "greenhouse",
+      "slug": "vardaspace",
+      "company": "Varda",
+      "title": "Flight Software Internship - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "El Segundo, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-01"
+    },
+    {
+      "key": "greenhouse:vardaspace:8010632003",
+      "ats": "greenhouse",
+      "slug": "vardaspace",
+      "company": "Varda",
+      "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "El Segundo, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-10-01"
+    },
+    {
       "key": "greenhouse:waymo:8243556",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -1877,6 +3615,66 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
       "firstSeen": "2026-11-24",
       "posted": "2026-10-01"
+    },
+    {
+      "key": "greenhouse:astranis:4704335006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Radiation Effects Engineer Intern (Winter 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704335006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-30"
+    },
+    {
+      "key": "greenhouse:astranis:4718203006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Automation & Controls Engineering Intern (Winter 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4718203006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-30"
+    },
+    {
+      "key": "greenhouse:astranis:4718206006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Automation & Controls Engineering Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4718206006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-30"
+    },
+    {
+      "key": "lever:hermeus:29c10a11-aa02-4d64-83d0-00001cbd3ac0",
+      "ats": "lever",
+      "slug": "hermeus",
+      "company": "Hermeus",
+      "title": "Loads & Dynamics Engineering Intern - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Los Angeles, CA"
+      ],
+      "url": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-30"
     },
     {
       "key": "greenhouse:imc:4796143101",
@@ -1894,19 +3692,19 @@
       "posted": "2026-09-30"
     },
     {
-      "key": "greenhouse:waymo:8240198",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+      "key": "lever:hermeus:78008094-ca81-4a0c-9a18-93b30f932acd",
+      "ats": "lever",
+      "slug": "hermeus",
+      "company": "Hermeus",
+      "title": "Flight Software Engineering Intern (Simulation/Hardware-In-The-Loop) - Spring & Summer 2027",
       "level": "intern",
       "category": "swe",
       "locations": [
-        "Mountain View, CA, USA"
+        "Los Angeles, CA"
       ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-30"
+      "url": "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-29"
     },
     {
       "key": "greenhouse:spacex:8854394002",
@@ -1969,6 +3767,22 @@
       ],
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
       "firstSeen": "2026-11-24",
+      "posted": "2026-09-25"
+    },
+    {
+      "key": "greenhouse:machindustries:4420626009",
+      "ats": "greenhouse",
+      "slug": "machindustries",
+      "company": "Mach Industries",
+      "title": "Summer 2027 Engineering Internship, Software/GNC",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Huntington Beach, California, United States",
+        "San Francisco, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
+      "firstSeen": "2026-12-22",
       "posted": "2026-09-25"
     },
     {
@@ -2080,6 +3894,66 @@
       "posted": "2026-09-22"
     },
     {
+      "key": "greenhouse:astranis:4704595006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Flight Software Intern (Winter 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-22"
+    },
+    {
+      "key": "greenhouse:astranis:4704598006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Flight Software Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-22"
+    },
+    {
+      "key": "greenhouse:astranis:4705214006",
+      "ats": "greenhouse",
+      "slug": "astranis",
+      "company": "Astranis",
+      "title": "Software Engineer Backend Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-22"
+    },
+    {
+      "key": "greenhouse:tanium:8176398",
+      "ats": "greenhouse",
+      "slug": "tanium",
+      "company": "Tanium",
+      "title": "Security Engineering Intern",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Durham, NC (Hybrid)"
+      ],
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8176398",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-22"
+    },
+    {
       "key": "greenhouse:waymo:8221956",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -2127,6 +4001,37 @@
       "posted": "2026-09-21"
     },
     {
+      "key": "greenhouse:upstart:8213476",
+      "ats": "greenhouse",
+      "slug": "upstart",
+      "company": "Upstart",
+      "title": "Applied Scientist Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "United States",
+        "Remote"
+      ],
+      "url": "https://careers.upstart.com/jobs?gh_jid=8213476",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-18"
+    },
+    {
+      "key": "greenhouse:rocketlab:7996576003",
+      "ats": "greenhouse",
+      "slug": "rocketlab",
+      "company": "Rocket Lab",
+      "title": "R&D Engineering Intern Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Albuquerque, NM"
+      ],
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996576003",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-17"
+    },
+    {
       "key": "greenhouse:andurilindustries:5236563007",
       "ats": "greenhouse",
       "slug": "andurilindustries",
@@ -2157,6 +4062,51 @@
       "posted": "2026-09-15"
     },
     {
+      "key": "greenhouse:singlestore:8205389",
+      "ats": "greenhouse",
+      "slug": "singlestore",
+      "company": "SingleStore",
+      "title": "Software Engineer-Helios-New Grad 2027",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-15"
+    },
+    {
+      "key": "greenhouse:singlestore:8205427",
+      "ats": "greenhouse",
+      "slug": "singlestore",
+      "company": "SingleStore",
+      "title": "Software Engineer-Engine-New Grad 2027",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205427",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-15"
+    },
+    {
+      "key": "greenhouse:singlestore:8205514",
+      "ats": "greenhouse",
+      "slug": "singlestore",
+      "company": "SingleStore",
+      "title": "Software Engineer Intern- Helios- 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205514",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-15"
+    },
+    {
       "key": "greenhouse:doordashusa:8171041",
       "ats": "greenhouse",
       "slug": "doordashusa",
@@ -2173,6 +4123,21 @@
       ],
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
       "firstSeen": "2026-11-24",
+      "posted": "2026-09-14"
+    },
+    {
+      "key": "greenhouse:epicgames:6148799004",
+      "ats": "greenhouse",
+      "slug": "epicgames",
+      "company": "Epic Games",
+      "title": "Level Design Intern",
+      "level": "intern",
+      "category": "product",
+      "locations": [
+        "Cary,North Carolina,United States"
+      ],
+      "url": "https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004",
+      "firstSeen": "2026-12-22",
       "posted": "2026-09-14"
     },
     {
@@ -2205,6 +4170,21 @@
       ],
       "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
       "firstSeen": "2026-11-24",
+      "posted": "2026-09-14"
+    },
+    {
+      "key": "greenhouse:singlestore:8154399",
+      "ats": "greenhouse",
+      "slug": "singlestore",
+      "company": "SingleStore",
+      "title": "Software Engineer Intern- Engine-2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
+      "firstSeen": "2026-12-22",
       "posted": "2026-09-14"
     },
     {
@@ -2314,6 +4294,56 @@
       "posted": "2026-09-10"
     },
     {
+      "key": "greenhouse:machindustries:4397035009",
+      "ats": "greenhouse",
+      "slug": "machindustries",
+      "company": "Mach Industries",
+      "title": "Spring 2027 Engineering Internship",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Huntington Beach, California, United States",
+        "San Francisco, California, United States",
+        "San Luis Obispo, California, United States",
+        "Victorville, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4397035009",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-10"
+    },
+    {
+      "key": "greenhouse:machindustries:4401995009",
+      "ats": "greenhouse",
+      "slug": "machindustries",
+      "company": "Mach Industries",
+      "title": "May 2027 New Graduate Engineer, Software",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Huntington Beach, California, United States",
+        "San Francisco, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4401995009",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-10"
+    },
+    {
+      "key": "greenhouse:tanium:8181017",
+      "ats": "greenhouse",
+      "slug": "tanium",
+      "company": "Tanium",
+      "title": "Software Engineering Intern – Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Durham, NC (Hybrid)",
+        "Walnut Creek, CA (Hybrid)"
+      ],
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8181017",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-10"
+    },
+    {
       "key": "ashby:hex:45022740-b0ca-4a54-a98b-b90f9b4a9a30",
       "ats": "ashby",
       "slug": "hex",
@@ -2326,6 +4356,36 @@
       ],
       "url": "https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30",
       "firstSeen": "2026-11-24",
+      "posted": "2026-09-09"
+    },
+    {
+      "key": "ashby:saronic:60afb634-5515-4347-824a-3816735541c2",
+      "ats": "ashby",
+      "slug": "saronic",
+      "company": "Saronic",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-09"
+    },
+    {
+      "key": "ashby:saronic:6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
+      "ats": "ashby",
+      "slug": "saronic",
+      "company": "Saronic",
+      "title": "Enterprise Technology Intern - AI and Automation (Summer 2027)",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
+      "firstSeen": "2026-12-22",
       "posted": "2026-09-09"
     },
     {
@@ -2424,6 +4484,51 @@
       "posted": "2026-09-03"
     },
     {
+      "key": "lever:hermeus:555263f6-c5ec-4489-ab07-1aea546b70e7",
+      "ats": "lever",
+      "slug": "hermeus",
+      "company": "Hermeus",
+      "title": "Flight Software & GNC Intern - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "url": "https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-03"
+    },
+    {
+      "key": "lever:hermeus:5b08e2df-c9db-4831-aece-67d89e744796",
+      "ats": "lever",
+      "slug": "hermeus",
+      "company": "Hermeus",
+      "title": "Software Engineering Intern (Command & Control) - Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-03"
+    },
+    {
+      "key": "ashby:skydio:ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
+      "ats": "ashby",
+      "slug": "skydio",
+      "company": "Skydio",
+      "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "San Mateo, California, United States"
+      ],
+      "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-03"
+    },
+    {
       "key": "ashby:snowflake:1bad12df-f443-426f-9d09-e96fc780d698",
       "ats": "ashby",
       "slug": "snowflake",
@@ -2452,6 +4557,66 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-02"
+    },
+    {
+      "key": "greenhouse:machindustries:4390274009",
+      "ats": "greenhouse",
+      "slug": "machindustries",
+      "company": "Mach Industries",
+      "title": "December 2026 New Graduate Engineer, Software / GNC",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "Huntington Beach, California, United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4390274009",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-02"
+    },
+    {
+      "key": "lever:hermeus:445db430-6f81-41cf-847a-56a947afb936",
+      "ats": "lever",
+      "slug": "hermeus",
+      "company": "Hermeus",
+      "title": "Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Los Angeles, CA"
+      ],
+      "url": "https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-01"
+    },
+    {
+      "key": "lever:hermeus:d87ed913-affc-475e-b721-c5b5f11c3c7b",
+      "ats": "lever",
+      "slug": "hermeus",
+      "company": "Hermeus",
+      "title": "Software Engineering Intern (HIL) - Spring/Summer 2027",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-09-01"
+    },
+    {
+      "key": "greenhouse:wehrtyou:8167806",
+      "ats": "greenhouse",
+      "slug": "wehrtyou",
+      "company": "Hudson River Trading",
+      "title": "Design Verification (DV) Engineer - 2027 Grads",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "New York, NY, United States"
+      ],
+      "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167806",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-08-31"
     },
     {
       "key": "ashby:sierra:149f368c-52d5-408f-ba26-ad888f318a00",
