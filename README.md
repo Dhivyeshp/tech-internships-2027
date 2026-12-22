@@ -16,7 +16,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [116 roles](#internships-software-engineering) | [85 roles](#internships-data-science-ml--ai) | [26 roles](#internships-product--design) |
+| 🎓 **Internships** | [115 roles](#internships-software-engineering) | [86 roles](#internships-data-science-ml--ai) | [26 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [11 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
@@ -80,7 +80,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Zoox** | Software Engineer Intern, Software Platforms & Product [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) | Oct 30 |
 | **Zoox** | Software Engineer Intern, Software Systems [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) | Oct 30 |
 | **Figma** | PhD Intern, Security Engineer (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | Oct 29 |
-| **Commonwealth Fusion** | Intern - Cryogenics Engineer - Spring 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) | Oct 26 |
 | **Commonwealth Fusion** | Intern - EHS Engineer - Spring or Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Oct 26 |
 | **Skydio** | Autonomy Engineer Intern, 2027 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b) | Oct 25 |
 | **Skydio** | PhD Autonomy Engineer Intern, 2027 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c) | Oct 25 |
@@ -146,6 +145,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Intern 🆕 | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) | Dec 22 |
 | **Airbnb** | Data Science Intern, Guest & Host (PhD) 🆕 | San Francisco, CA | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | Dec 21 |
 | **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) 🆕 | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) | Dec 21 |
 | **Pika** | Growth Analytics Intern, Applied AI | Palo Alto HQ | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Dec 18 |

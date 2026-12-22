@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:waymo:8508232",
+      "ats": "greenhouse",
+      "slug": "waymo",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "Mountain View, California"
+      ],
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "firstSeen": "2026-12-22",
+      "posted": "2026-12-22"
+    },
+    {
       "key": "greenhouse:airbnb:8506861",
       "ats": "greenhouse",
       "slug": "airbnb",
@@ -2536,21 +2551,6 @@
       "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004",
       "firstSeen": "2026-12-22",
       "posted": "2026-10-27"
-    },
-    {
-      "key": "lever:cfsenergy:12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
-      "ats": "lever",
-      "slug": "cfsenergy",
-      "company": "Commonwealth Fusion",
-      "title": "Intern - Cryogenics Engineer - Spring 2027",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Devens, MA"
-      ],
-      "url": "https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
-      "firstSeen": "2026-12-22",
-      "posted": "2026-10-26"
     },
     {
       "key": "lever:cfsenergy:3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
