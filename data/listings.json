@@ -1,6 +1,22 @@
 {
   "listings": [
     {
+      "key": "greenhouse:databricks:8975456002",
+      "ats": "greenhouse",
+      "slug": "databricks",
+      "company": "Databricks",
+      "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+      "level": "newgrad",
+      "category": "data",
+      "locations": [
+        "New York City, New York",
+        "San Francisco, California"
+      ],
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+      "firstSeen": "2026-12-23",
+      "posted": "2026-12-23"
+    },
+    {
       "key": "greenhouse:waymo:8508232",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -951,21 +967,6 @@
         "Seattle, WA, US"
       ],
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-      "firstSeen": "2026-12-08",
-      "posted": "2026-12-07"
-    },
-    {
-      "key": "greenhouse:waymo:8458009",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "Mountain View, California"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
       "firstSeen": "2026-12-08",
       "posted": "2026-12-07"
     },
@@ -3118,21 +3119,6 @@
       "posted": "2026-10-13"
     },
     {
-      "key": "greenhouse:goatgroup:4741495005",
-      "ats": "greenhouse",
-      "slug": "goatgroup",
-      "company": "GOAT",
-      "title": "Marketing Engineer I",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Remote US"
-      ],
-      "url": "https://job-boards.greenhouse.io/goatgroup/jobs/4741495005",
-      "firstSeen": "2026-12-22",
-      "posted": "2026-10-12"
-    },
-    {
       "key": "ashby:hex:f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
       "ats": "ashby",
       "slug": "hex",
@@ -3233,8 +3219,7 @@
       "level": "intern",
       "category": "swe",
       "locations": [
-        "San Francisco, CA",
-        "Sunnyvale, CA"
+        "San Francisco, CA"
       ],
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
       "firstSeen": "2026-11-24",

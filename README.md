@@ -12,12 +12,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**296** open roles at **71** companies (tracking 272) · last updated **December 23, 2026**
+**295** open roles at **70** companies (tracking 272) · last updated **December 23, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [86 roles](#internships-data-science-ml--ai) | [26 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [11 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [85 roles](#internships-data-science-ml--ai) | [26 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [56 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -97,7 +97,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Affirm** | IT Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011375003) | Oct 9 |
 | **Coinbase** | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Oct 9 |
 | **Zipline** | Firmware Engineer Intern (Summer 2027) | South San Francisco, California, USA | [Apply](https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003) | Oct 9 |
-| **DoorDash** | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA<br>Sunnyvale, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) | Oct 8 |
+| **DoorDash** | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) | Oct 8 |
 | **Pure Storage** | Software Engineer Intern (Summer 2027) | Santa Clara, California | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8249749) | Oct 6 |
 | **Waymo** | 2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8257205) | Oct 5 |
 | **Affirm** | Software Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | Oct 2 |
@@ -160,7 +160,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Dec 8 |
 | **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | Dec 7 |
 | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US<br>Seattle, WA, US | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | Dec 7 |
-| **Waymo** | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8458009) | Dec 7 |
 | **Waymo** | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) | Nov 30 |
 | **Zoox** | PhD Data Scientist Intern [Summer 2027] | Foster City, CA<br>Boston, MA | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Nov 30 |
 | **SambaNova** | AI Performance Engineer Intern | Austin, Texas, United States<br>San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | Nov 25 |
@@ -304,7 +303,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Quora** | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote - Multiple Locations<br>United States | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52) | Oct 20 |
 | **Palantir** | Software Engineer, New Grad - Query Engines | New York, NY | [Apply](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | Oct 19 |
 | **SpaceX** | New Graduate Engineer, Infrastructure | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) | Oct 16 |
-| **GOAT** | Marketing Engineer I | Remote US | [Apply](https://job-boards.greenhouse.io/goatgroup/jobs/4741495005) | Oct 12 |
 | **Twitch** | Software Engineer I - Community Growth | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8879673002) | Oct 8 |
 | **Affirm** | Software Engineer, Early Career (NYC) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | Oct 6 |
 | **Affirm** | Software Engineer, Early Career (SF) | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | Oct 6 |
@@ -330,6 +328,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🆕 | New York City, New York<br>San Francisco, California | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
 | **Anthropic** | Associate Applied AI, Rotational Program | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | Dec 18 |
 | **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations<br>United States | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Dec 16 |
 | **Roblox** | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Dec 15 |
