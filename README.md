@@ -12,24 +12,24 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**295** open roles at **70** companies (tracking 272) · last updated **December 23, 2026**
+**296** open roles at **71** companies (tracking 272) · last updated **December 24, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [85 roles](#internships-data-science-ml--ai) | [26 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [56 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [86 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Kodiak Robotics** | Software Internships - General Application 🆕 | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Dec 21 |
-| **Lucid** | AME Intern - Logistics Engineering 🆕 | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Dec 21 |
-| **Motional** | 2027 Research Engineering Intern – PhD – Behaviors 🆕 | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Dec 21 |
-| **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) 🆕 | Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) | Dec 21 |
-| **Motional** | 2027 Research Engineering Intern – PhD – Actions (Motion Planning) 🆕 | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003) | Dec 21 |
-| **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) 🆕 | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) | Dec 21 |
-| **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (Data Mining) 🆕 | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8240747003#/8240747003) | Dec 21 |
+| **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Dec 21 |
+| **Lucid** | AME Intern - Logistics Engineering | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Dec 21 |
+| **Motional** | 2027 Research Engineering Intern – PhD – Behaviors | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Dec 21 |
+| **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) | Dec 21 |
+| **Motional** | 2027 Research Engineering Intern – PhD – Actions (Motion Planning) | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003) | Dec 21 |
+| **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) | Dec 21 |
+| **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (Data Mining) | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8240747003#/8240747003) | Dec 21 |
 | **Rubrik** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) | Dec 18 |
 | **Handshake** | Software Engineer Intern | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) | Dec 17 |
 | **Planet** | Intern, Geometric Software Engineer | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | Dec 17 |
@@ -141,8 +141,8 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
 | **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Intern 🆕 | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) | Dec 22 |
-| **Airbnb** | Data Science Intern, Guest & Host (PhD) 🆕 | San Francisco, CA | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | Dec 21 |
-| **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) 🆕 | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) | Dec 21 |
+| **Airbnb** | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | Dec 21 |
+| **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) | Dec 21 |
 | **Pika** | Growth Analytics Intern, Applied AI | Palo Alto HQ | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Dec 18 |
 | **Roblox** | [2027] Analytics Data Product Intern | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | Dec 18 |
 | **Tanium** | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid)<br>Emeryville, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) | Dec 18 |
@@ -154,6 +154,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Lucid** | Intern, ADAS Product Benchmarking & Analytics, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Dec 11 |
 | **Planet** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | Dec 11 |
 | **iCapital** | AI - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) | Dec 9 |
+| **Abridge** | Research Scientist Intern | NYC Office | [Apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6) | Dec 8 |
 | **Lucid** | Intern, IT AI Engineering, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) | Dec 8 |
 | **Lucid** | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) | Dec 8 |
 | **Lucid** | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | Dec 8 |
@@ -232,7 +233,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Oscar Health** | Product Design Intern 🆕 | New York, New York, United States | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) | Dec 21 |
+| **Oscar Health** | Product Design Intern | New York, New York, United States | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) | Dec 21 |
 | **Rubrik** | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Dec 18 |
 | **Rubrik** | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Dec 18 |
 | **Rubrik** | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Dec 18 |
@@ -256,7 +257,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Databricks** | Product Design Intern (2027 Start) | San Francisco, California<br>Seattle, Washington | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) | Oct 9 |
 | **Epic Games** | Level Design Intern | Cary,North Carolina,United States | [Apply](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) | Sep 14 |
 | **Figma** | Product Design Intern (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) | Sep 14 |
-| **Coinbase** | Associate Product Manager Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) | Sep 8 |
 | **DoorDash** | Product Design, Intern (Summer 2027) | New York City, NY<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) | Sep 3 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
@@ -265,6 +265,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Axon** | Full Stack Software Engineer I, Marketplace 🆕 | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) | Dec 23 |
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | Dec 18 |
 | **Twitch** | Software Engineer I, Creator Monetization | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | Dec 17 |
 | **Roblox** | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | Dec 15 |

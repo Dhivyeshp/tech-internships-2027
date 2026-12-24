@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:axon:8242781003",
+      "ats": "greenhouse",
+      "slug": "axon",
+      "company": "Axon",
+      "title": "Full Stack Software Engineer I, Marketplace",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "New York-Office(27th St)"
+      ],
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8242781003",
+      "firstSeen": "2026-12-24",
+      "posted": "2026-12-23"
+    },
+    {
       "key": "greenhouse:databricks:8975456002",
       "ats": "greenhouse",
       "slug": "databricks",
@@ -773,6 +788,21 @@
       "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698",
       "firstSeen": "2026-12-16",
       "posted": "2026-12-09"
+    },
+    {
+      "key": "ashby:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+      "ats": "ashby",
+      "slug": "abridge",
+      "company": "Abridge",
+      "title": "Research Scientist Intern",
+      "level": "intern",
+      "category": "data",
+      "locations": [
+        "NYC Office"
+      ],
+      "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+      "firstSeen": "2026-12-24",
+      "posted": "2026-12-08"
     },
     {
       "key": "greenhouse:lucidmotors:5290776007",
@@ -4372,21 +4402,6 @@
       "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
       "firstSeen": "2026-12-22",
       "posted": "2026-09-09"
-    },
-    {
-      "key": "greenhouse:coinbase:8168322",
-      "ats": "greenhouse",
-      "slug": "coinbase",
-      "company": "Coinbase",
-      "title": "Associate Product Manager Intern",
-      "level": "intern",
-      "category": "product",
-      "locations": [
-        "Hybrid - San Francisco, CA"
-      ],
-      "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-08"
     },
     {
       "key": "greenhouse:coinbase:8175441",
