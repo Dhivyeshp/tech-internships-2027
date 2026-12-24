@@ -12,12 +12,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**295** open roles at **71** companies (tracking 272) · last updated **December 24, 2026**
+**296** open roles at **71** companies (tracking 272) · last updated **December 24, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
 | 🎓 **Internships** | [110 roles](#internships-software-engineering) | [86 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [56 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -265,6 +265,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Axon** | Full Stack Software Engineer I, Partner Portal & Admin 🆕 | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) | Dec 24 |
 | **Axon** | Full Stack Software Engineer I, Marketplace 🆕 | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) | Dec 23 |
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | Dec 18 |
 | **Twitch** | Software Engineer I, Creator Monetization | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | Dec 17 |

@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:axon:8242783003",
+      "ats": "greenhouse",
+      "slug": "axon",
+      "company": "Axon",
+      "title": "Full Stack Software Engineer I, Partner Portal & Admin",
+      "level": "newgrad",
+      "category": "swe",
+      "locations": [
+        "New York-Office(27th St)"
+      ],
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8242783003",
+      "firstSeen": "2026-12-24",
+      "posted": "2026-12-24"
+    },
+    {
       "key": "greenhouse:axon:8242781003",
       "ats": "greenhouse",
       "slug": "axon",
