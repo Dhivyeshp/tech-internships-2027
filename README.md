@@ -12,12 +12,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**296** open roles at **71** companies (tracking 272) · last updated **December 24, 2026**
+**295** open roles at **71** companies (tracking 272) · last updated **December 24, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
 | 🎓 **Internships** | [110 roles](#internships-software-engineering) | [86 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🚀 **New Grad & Entry Level** | [56 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -301,7 +301,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Twitch** | Software Engineer I - Engagement Growth | San Francisco, CA<br>Seattle, WA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8917377002) | Oct 26 |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed | New York, NY | [Apply](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) | Oct 22 |
 | **Affirm** | Analyst, Early Career (Full Stack) | New York, New York, United States<br>San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | Oct 21 |
-| **Quora** | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote - Multiple Locations<br>United States | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52) | Oct 20 |
 | **Palantir** | Software Engineer, New Grad - Query Engines | New York, NY | [Apply](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | Oct 19 |
 | **SpaceX** | New Graduate Engineer, Infrastructure | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) | Oct 16 |
 | **Twitch** | Software Engineer I - Community Growth | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8879673002) | Oct 8 |
