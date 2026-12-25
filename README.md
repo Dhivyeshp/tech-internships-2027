@@ -12,7 +12,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**296** open roles at **71** companies (tracking 272) · last updated **December 24, 2026**
+**296** open roles at **71** companies (tracking 272) · last updated **December 25, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Intern 🆕 | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) | Dec 22 |
+| **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) | Dec 22 |
 | **Airbnb** | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | Dec 21 |
 | **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) | Dec 21 |
 | **Pika** | Growth Analytics Intern, Applied AI | Palo Alto HQ | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Dec 18 |
