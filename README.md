@@ -12,11 +12,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**296** open roles at **71** companies (tracking 272) · last updated **December 25, 2026**
+**295** open roles at **71** companies (tracking 272) · last updated **December 25, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [86 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [85 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
@@ -179,7 +179,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Match Group** | Data Scientist Intern | San Francisco, California | [Apply](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) | Nov 6 |
 | **Match Group** | Machine Learning Engineer Intern | Palo Alto, California | [Apply](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) | Nov 6 |
 | **Waymo** | 2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8351210) | Nov 6 |
-| **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model) | Mountain View, California, United States | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8358262) | Nov 6 |
 | **Zoox** | Data Science Intern [Summer 2027] | Foster City, CA<br>Boston, MA | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | Nov 6 |
 | **Palantir** | Software Engineer, Internship - Sovereign AI Systems | New York, NY | [Apply](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) | Nov 5 |
 | **Stripe** | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) | Oct 30 |
