@@ -12,7 +12,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**295** open roles at **71** companies (tracking 272) · last updated **December 25, 2026**
+**295** open roles at **71** companies (tracking 272) · last updated **December 26, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
@@ -265,7 +265,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin 🆕 | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) | Dec 24 |
-| **Axon** | Full Stack Software Engineer I, Marketplace 🆕 | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) | Dec 23 |
+| **Axon** | Full Stack Software Engineer I, Marketplace | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) | Dec 23 |
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | Dec 18 |
 | **Twitch** | Software Engineer I, Creator Monetization | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | Dec 17 |
 | **Roblox** | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | Dec 15 |
@@ -328,7 +328,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🆕 | New York City, New York<br>San Francisco, California | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
+| **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York<br>San Francisco, California | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
 | **Anthropic** | Associate Applied AI, Rotational Program | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | Dec 18 |
 | **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations<br>United States | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Dec 16 |
 | **Roblox** | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Dec 15 |
