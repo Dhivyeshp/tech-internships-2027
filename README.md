@@ -17,11 +17,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**295** open roles at **71** companies (tracking 272) · last updated **December 27, 2026**
+**294** open roles at **71** companies (tracking 272) · last updated **December 27, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [85 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
@@ -214,7 +214,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Pinterest** | PhD Machine Learning Internship 2027 (USA) | San Francisco, CA, US<br>Palo Alto, CA, US<br>Seattle, WA, US<br>+1 more | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) | Oct 1 |
 | **Pinterest** | PhD Data Science Internship 2027 (USA) | San Francisco, CA, US<br>Palo Alto, CA, US<br>Seattle, WA, US<br>+1 more | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) | Oct 1 |
 | **Pinterest** | UX Quantitative Research Intern (USA) | Remote, US<br>San Francisco, CA, US<br>Seattle, WA, US<br>+1 more | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | Oct 1 |
-| **Lyft** | Applied Scientist Intern, PhD (Summer 2027) | San Francisco, CA | [Apply](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | Sep 28 |
 | **Waymo** | 2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8237997) | Sep 28 |
 | **DoorDash** | Machine Learning Intern (PhD) - Summer 2027 | San Francisco, CA<br>Sunnyvale, CA<br>New York City, NY<br>+1 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | Sep 25 |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning | Mountain View, CA, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8233746) | Sep 25 |

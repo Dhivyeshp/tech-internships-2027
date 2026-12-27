@@ -3721,21 +3721,6 @@
       "posted": "2026-09-29"
     },
     {
-      "key": "greenhouse:lyft:8843341002",
-      "ats": "greenhouse",
-      "slug": "lyft",
-      "company": "Lyft",
-      "title": "Applied Scientist Intern, PhD (Summer 2027)",
-      "level": "intern",
-      "category": "data",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-28"
-    },
-    {
       "key": "greenhouse:waymo:8237997",
       "ats": "greenhouse",
       "slug": "waymo",
