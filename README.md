@@ -4,6 +4,11 @@ A free list of **internships** and **new grad / entry-level** roles in software 
 
 Every link goes straight to the company's own application page. No sign-ups, no middlemen.
 
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.webp" alt="A departure board of internships updating as roles open and close" width="100%"></a>
+  <br><sub><a href="docs/demo.mp4">Watch with sound</a></sub>
+</p>
+
 > ⭐ Star the repo to keep it handy, and share it with anyone who's job hunting.
 
 **How to read the tables**
