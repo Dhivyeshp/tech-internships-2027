@@ -17,11 +17,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**294** open roles at **71** companies (tracking 272) · last updated **December 28, 2026**
+**292** open roles at **70** companies (tracking 272) · last updated **December 28, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [110 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🎓 **Internships** | [108 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
@@ -79,13 +79,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Notion** | Software Engineering Intern, iOS (Summer 2027) | New York, New York | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | Nov 6 |
 | **Notion** | Software Engineering Intern, Full Stack (Summer 2027) | San Francisco, California | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | Nov 6 |
 | **Varda** | Site Reliability Internship - Summer 2027 | El Segundo, California, United States | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003) | Nov 6 |
-| **Waymo** | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832) | Nov 6 |
 | **Palantir** | Software Engineer, Internship - Data Connectors | New York, NY | [Apply](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) | Nov 4 |
 | **Zoox** | PhD Software Engineer Intern, Autonomy Software [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877) | Oct 30 |
 | **Zoox** | Software Engineer Intern, Software Platforms & Product [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) | Oct 30 |
 | **Zoox** | Software Engineer Intern, Software Systems [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) | Oct 30 |
 | **Figma** | PhD Intern, Security Engineer (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | Oct 29 |
-| **Commonwealth Fusion** | Intern - EHS Engineer - Spring or Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Oct 26 |
 | **Skydio** | Autonomy Engineer Intern, 2027 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b) | Oct 25 |
 | **Skydio** | PhD Autonomy Engineer Intern, 2027 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c) | Oct 25 |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Warp Speed | New York, NY | [Apply](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) | Oct 22 |

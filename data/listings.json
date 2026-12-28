@@ -2112,21 +2112,6 @@
       "posted": "2026-11-06"
     },
     {
-      "key": "greenhouse:waymo:8350832",
-      "ats": "greenhouse",
-      "slug": "waymo",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-11-06"
-    },
-    {
       "key": "greenhouse:waymo:8351210",
       "ats": "greenhouse",
       "slug": "waymo",
@@ -2582,21 +2567,6 @@
       "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004",
       "firstSeen": "2026-12-22",
       "posted": "2026-10-27"
-    },
-    {
-      "key": "lever:cfsenergy:3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
-      "ats": "lever",
-      "slug": "cfsenergy",
-      "company": "Commonwealth Fusion",
-      "title": "Intern - EHS Engineer - Spring or Summer 2027",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Devens, MA"
-      ],
-      "url": "https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
-      "firstSeen": "2026-12-22",
-      "posted": "2026-10-26"
     },
     {
       "key": "greenhouse:twitch:8917377002",
