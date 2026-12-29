@@ -17,12 +17,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**292** open roles at **70** companies (tracking 272) · last updated **December 28, 2026**
+**287** open roles at **69** companies (tracking 272) · last updated **December 29, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [108 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [57 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [106 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [54 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -134,8 +134,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Hermeus** | Software Engineering Intern (Command & Control) - Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796) | Sep 3 |
 | **Hermeus** | Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027 | Los Angeles, CA | [Apply](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936) | Sep 1 |
 | **Hermeus** | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | Sep 1 |
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) | San Francisco, CA<br>New York, NY | [Apply](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) | Aug 31 |
-| **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) | Aug 31 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -320,9 +318,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Scale AI** | Software Engineer - New Grad | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) | Sep 4 |
 | **Anduril** | 2027 Early Career Flight Software Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007) | Sep 2 |
 | **Mach Industries** | December 2026 New Graduate Engineer, Software / GNC | Huntington Beach, California, United States | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4390274009) | Sep 2 |
-| **Hudson River Trading** | Design Verification (DV) Engineer - 2027 Grads | New York, NY, United States | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167806) | Aug 31 |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) | San Francisco, CA<br>New York, NY | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) | Aug 31 |
-| **Stripe** | Software Engineer, New Grad | San Francisco, Seattle, New York | [Apply](https://stripe.com/jobs/search?gh_jid=8128744) | Aug 31 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
