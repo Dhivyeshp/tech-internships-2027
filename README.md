@@ -17,17 +17,18 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**286** open roles at **71** companies (tracking 272) · last updated **December 30, 2026**
+**287** open roles at **71** companies (tracking 272) · last updated **December 30, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
 | 🎓 **Internships** | [105 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [54 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🚀 **New Grad & Entry Level** | [55 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Skydio** | Embedded Software Engineer Intern - Fall 2027 🆕 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | Dec 30 |
 | **Commonwealth Fusion** | Intern - Microwave Engineer - Summer 2027 🆕 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Dec 29 |
 | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Dec 21 |
 | **Lucid** | AME Intern - Logistics Engineering | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Dec 21 |
@@ -120,7 +121,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Astranis** | Flight Software Intern (Summer 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704598006) | Sep 22 |
 | **Astranis** | Software Engineer Backend Intern (Summer 2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705214006) | Sep 22 |
 | **Tanium** | Security Engineering Intern | Durham, NC (Hybrid) | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176398) | Sep 22 |
-| **Rocket Lab** | R&D Engineering Intern Summer 2027 | Albuquerque, NM | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) | Sep 17 |
 | **Anduril** | Winter 2027 Software Engineer Co-op | Quincy, Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007) | Sep 15 |
 | **SingleStore** | Software Engineer Intern- Helios- 2027 | United States | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8205514) | Sep 15 |
 | **DoorDash** | Software Engineer, Intern (Summer 2027) - US | New York, NY<br>San Francisco, CA<br>Sunnyvale, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | Sep 14 |
@@ -302,6 +302,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Palantir** | Software Engineer, New Grad - Query Engines | New York, NY | [Apply](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | Oct 19 |
 | **SpaceX** | New Graduate Engineer, Infrastructure | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) | Oct 16 |
 | **Twitch** | Software Engineer I - Community Growth | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8879673002) | Oct 8 |
+| **Relativity Space** | Instrumentation & Controls Engineer I | Cape Canaveral, Florida, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8870944002?gh_jid=8870944002) | Oct 7 |
 | **Affirm** | Software Engineer, Early Career (NYC) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | Oct 6 |
 | **Affirm** | Software Engineer, Early Career (SF) | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | Oct 6 |
 | **IMC Trading** | Software Engineer, Early Career | Chicago, United States | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101) | Sep 30 |
