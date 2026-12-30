@@ -17,12 +17,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**289** open roles at **71** companies (tracking 272) · last updated **December 29, 2026**
+**286** open roles at **71** companies (tracking 272) · last updated **December 30, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [107 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [55 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [105 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [54 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -133,8 +133,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Saronic** | Software Engineer Intern (Summer 2027) | Austin, TX | [Apply](https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2) | Sep 9 |
 | **Hermeus** | Flight Software & GNC Intern - Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7) | Sep 3 |
 | **Hermeus** | Software Engineering Intern (Command & Control) - Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796) | Sep 3 |
-| **Hermeus** | Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027 | Los Angeles, CA | [Apply](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936) | Sep 1 |
-| **Hermeus** | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | Sep 1 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -297,7 +295,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **SambaNova** | Compiler Engineer - New Grad | Austin, Texas, United States<br>San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) | Oct 27 |
 | **SambaNova** | Runtime Engineer - New Grad | Austin, Texas, United States<br>San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) | Oct 27 |
 | **SambaNova** | Cloud Platform Engineer - New Grad | Austin, Texas, United States<br>San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004) | Oct 27 |
-| **SambaNova** | Design Verification Engineer, New Grad | San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004) | Oct 27 |
 | **SambaNova** | Post-Silicon Validation Engineer, New Grad | San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004) | Oct 27 |
 | **Twitch** | Software Engineer I - Engagement Growth | San Francisco, CA<br>Seattle, WA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8917377002) | Oct 26 |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed | New York, NY | [Apply](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) | Oct 22 |
