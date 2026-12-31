@@ -1,6 +1,21 @@
 {
   "listings": [
     {
+      "key": "greenhouse:nuro:8470421",
+      "ats": "greenhouse",
+      "slug": "nuro",
+      "company": "Nuro",
+      "title": "2027 Summer Intern, Embedded Software Engineer",
+      "level": "intern",
+      "category": "swe",
+      "locations": [
+        "Mountain View, California (HQ)"
+      ],
+      "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+      "firstSeen": "2026-12-31",
+      "posted": "2026-12-31"
+    },
+    {
       "key": "ashby:skydio:8994767e-fd53-4ca2-b0ef-fe0923c1e260",
       "ats": "ashby",
       "slug": "skydio",

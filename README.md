@@ -17,17 +17,18 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**284** open roles at **71** companies (tracking 272) · last updated **December 31, 2026**
+**285** open roles at **72** companies (tracking 272) · last updated **December 31, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [105 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
+| 🎓 **Internships** | [106 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [52 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
+| **Nuro** | 2027 Summer Intern, Embedded Software Engineer 🆕 | Mountain View, California (HQ) | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) | Dec 31 |
 | **Skydio** | Embedded Software Engineer Intern - Fall 2027 🆕 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | Dec 30 |
 | **Commonwealth Fusion** | Intern - Microwave Engineer - Summer 2027 🆕 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Dec 29 |
 | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Dec 21 |
