@@ -65,7 +65,7 @@
       "ats": "greenhouse",
       "slug": "databricks",
       "company": "Databricks",
-      "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+      "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
       "level": "newgrad",
       "category": "data",
       "locations": [
@@ -936,21 +936,6 @@
         "Stennis Space Center, Mississippi, United States"
       ],
       "url": "https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002",
-      "firstSeen": "2026-12-22",
-      "posted": "2026-12-08"
-    },
-    {
-      "key": "greenhouse:rocketlab:7785980003",
-      "ats": "greenhouse",
-      "slug": "rocketlab",
-      "company": "Rocket Lab",
-      "title": "Flight Software Engineer I",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Littleton, CO"
-      ],
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003",
       "firstSeen": "2026-12-22",
       "posted": "2026-12-08"
     },
@@ -4511,36 +4496,6 @@
       "url": "https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-03"
-    },
-    {
-      "key": "greenhouse:andurilindustries:5228868007",
-      "ats": "greenhouse",
-      "slug": "andurilindustries",
-      "company": "Anduril",
-      "title": "2027 Early Career Flight Software Engineer",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Costa Mesa, California, United States"
-      ],
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-02"
-    },
-    {
-      "key": "greenhouse:machindustries:4390274009",
-      "ats": "greenhouse",
-      "slug": "machindustries",
-      "company": "Mach Industries",
-      "title": "December 2026 New Graduate Engineer, Software / GNC",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Huntington Beach, California, United States"
-      ],
-      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4390274009",
-      "firstSeen": "2026-12-22",
-      "posted": "2026-09-02"
     }
   ]
 }

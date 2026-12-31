@@ -17,12 +17,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**287** open roles at **71** companies (tracking 272) · last updated **December 30, 2026**
+**284** open roles at **71** companies (tracking 272) · last updated **December 31, 2026**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
 | 🎓 **Internships** | [105 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [55 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🚀 **New Grad & Entry Level** | [52 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -272,7 +272,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Roblox** | [2027] Engine Software Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | Dec 15 |
 | **SpaceX** | New Graduate Software Engineer (Starshield) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) | Dec 11 |
 | **Relativity Space** | Infrastructure Engineer I | Stennis Space Center, Mississippi, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002) | Dec 8 |
-| **Rocket Lab** | Flight Software Engineer I | Littleton, CO | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) | Dec 8 |
 | **Affirm** | Software Engineer I, Backend | Remote US | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Dec 4 |
 | **Twitch** | Software Engineer I, Ads | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) | Dec 4 |
 | **Relativity Space** | Software Engineer I | Long Beach, California, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002) | Dec 3 |
@@ -316,8 +315,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **SpaceX** | New Graduate Engineer, Software (Starship) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | Sep 8 |
 | **DoorDash** | Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US | Los Angeles, CA<br>New York, NY<br>San Francisco, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) | Sep 4 |
 | **Scale AI** | Software Engineer - New Grad | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) | Sep 4 |
-| **Anduril** | 2027 Early Career Flight Software Engineer | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007) | Sep 2 |
-| **Mach Industries** | December 2026 New Graduate Engineer, Software / GNC | Huntington Beach, California, United States | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4390274009) | Sep 2 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -325,7 +322,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
-| **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York<br>San Francisco, California | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
+| **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027) | New York City, New York<br>San Francisco, California | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
 | **Anthropic** | Associate Applied AI, Rotational Program | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | Dec 18 |
 | **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations<br>United States | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Dec 16 |
 | **Roblox** | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Dec 15 |
