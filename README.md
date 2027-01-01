@@ -17,12 +17,12 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**285** open roles at **72** companies (tracking 272) · last updated **December 31, 2026**
+**280** open roles at **72** companies (tracking 272) · last updated **January 1, 2027**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [106 roles](#internships-software-engineering) | [84 roles](#internships-data-science-ml--ai) | [25 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [52 roles](#new-grad--entry-level-software-engineering) | [12 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🎓 **Internships** | [104 roles](#internships-software-engineering) | [83 roles](#internships-data-science-ml--ai) | [24 roles](#internships-product--design) |
+| 🚀 **New Grad & Entry Level** | [52 roles](#new-grad--entry-level-software-engineering) | [11 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
@@ -30,7 +30,7 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 |---|---|---|:---:|---|
 | **Nuro** | 2027 Summer Intern, Embedded Software Engineer 🆕 | Mountain View, California (HQ) | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) | Dec 31 |
 | **Skydio** | Embedded Software Engineer Intern - Fall 2027 🆕 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | Dec 30 |
-| **Commonwealth Fusion** | Intern - Microwave Engineer - Summer 2027 🆕 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Dec 29 |
+| **Commonwealth Fusion** | Intern - Microwave Engineer - Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Dec 29 |
 | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Dec 21 |
 | **Lucid** | AME Intern - Logistics Engineering | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Dec 21 |
 | **Motional** | 2027 Research Engineering Intern – PhD – Behaviors | Boston, Massachusetts, United States<br>Pittsburgh, Pennsylvania, United States | [Apply](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Dec 21 |
@@ -132,8 +132,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Tanium** | Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid)<br>Walnut Creek, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181017) | Sep 10 |
 | **Hex** | Product Engineer Intern | San Francisco | [Apply](https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30) | Sep 9 |
 | **Saronic** | Software Engineer Intern (Summer 2027) | Austin, TX | [Apply](https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2) | Sep 9 |
-| **Hermeus** | Flight Software & GNC Intern - Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7) | Sep 3 |
-| **Hermeus** | Software Engineering Intern (Command & Control) - Summer 2027 | Atlanta, GA | [Apply](https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796) | Sep 3 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -224,7 +222,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA<br>New York, NY | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) | Sep 11 |
 | **Saronic** | Enterprise Technology Intern - AI and Automation (Summer 2027) | Austin, TX | [Apply](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1) | Sep 9 |
 | **Coinbase** | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | [Apply](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) | Sep 8 |
-| **Skydio** | Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9) | Sep 3 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -256,7 +253,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Databricks** | Product Design Intern (2027 Start) | San Francisco, California<br>Seattle, Washington | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) | Oct 9 |
 | **Epic Games** | Level Design Intern | Cary,North Carolina,United States | [Apply](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) | Sep 14 |
 | **Figma** | Product Design Intern (2027) | San Francisco, CA<br>New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) | Sep 14 |
-| **DoorDash** | Product Design, Intern (Summer 2027) | New York City, NY<br>San Francisco, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) | Sep 3 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
@@ -334,7 +330,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **SambaNova** | AI Performance Engineer - New Grad | Austin, Texas, United States<br>San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224936004) | Oct 20 |
 | **DoorDash** | Applied Scientist, Experimentation — New Graduate PhD | California, CA<br>San Francisco, CA<br>Seattle, WA<br>+1 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | Oct 17 |
 | **Belvedere Trading** | Quantitative Researcher - Entry Level 2027 | Chicago, Illinois | [Apply](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68) | Oct 5 |
-| **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | [Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) | Sep 3 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 
