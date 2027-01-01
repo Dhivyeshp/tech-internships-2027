@@ -1124,36 +1124,6 @@
       "posted": "2026-12-01"
     },
     {
-      "key": "greenhouse:robinhood:8406644",
-      "ats": "greenhouse",
-      "slug": "robinhood",
-      "company": "Robinhood",
-      "title": "Product Design Intern (Summer 2027)",
-      "level": "intern",
-      "category": "product",
-      "locations": [
-        "New York, NY"
-      ],
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-      "firstSeen": "2026-12-02",
-      "posted": "2026-12-01"
-    },
-    {
-      "key": "greenhouse:robinhood:8417735",
-      "ats": "greenhouse",
-      "slug": "robinhood",
-      "company": "Robinhood",
-      "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "level": "intern",
-      "category": "swe",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-      "firstSeen": "2026-12-02",
-      "posted": "2026-12-01"
-    },
-    {
       "key": "ashby:skydio:ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
       "ats": "ashby",
       "slug": "skydio",

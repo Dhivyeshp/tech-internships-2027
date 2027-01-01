@@ -17,11 +17,11 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**280** open roles at **72** companies (tracking 272) · last updated **January 1, 2027**
+**278** open roles at **72** companies (tracking 272) · last updated **January 1, 2027**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
-| 🎓 **Internships** | [104 roles](#internships-software-engineering) | [83 roles](#internships-data-science-ml--ai) | [24 roles](#internships-product--design) |
+| 🎓 **Internships** | [103 roles](#internships-software-engineering) | [83 roles](#internships-data-science-ml--ai) | [23 roles](#internships-product--design) |
 | 🚀 **New Grad & Entry Level** | [52 roles](#new-grad--entry-level-software-engineering) | [11 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
@@ -53,7 +53,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Planet** | Intern, Engineering Program Management | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | Dec 8 |
 | **iCapital** | Platform Infrastructure - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002) | Dec 7 |
 | **Lucid** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) | Dec 1 |
-| **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Dec 1 |
 | **Skydio** | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) | Dec 1 |
 | **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Nov 25 |
 | **SambaNova** | Compiler Engineer Intern | Austin, Texas, United States<br>San Jose, California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) | Nov 25 |
@@ -238,7 +237,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **Zoox** | UX Researcher Intern, Rider Experience [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) | Dec 8 |
 | **Duolingo** | Motion Designer Thrive Intern | Detroit, MI | [Apply](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | Dec 7 |
 | **Tanium** | Product Management Intern – Summer 2027 | Addison, TX (Hybrid)<br>Bellevue, WA (Hybrid)<br>Durham, NC (Hybrid)<br>+1 more | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Dec 4 |
-| **Robinhood** | Product Design Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | Dec 1 |
 | **Snowflake** | Product Management Intern (Summer 2027) | US-CA-Menlo Park | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | Nov 24 |
 | **iCapital** | Product Management - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) | Nov 20 |
 | **Sigma Computing** | Product Design Graduate Intern (Summer 2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8208914003) | Nov 19 |
