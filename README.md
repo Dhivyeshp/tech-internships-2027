@@ -17,19 +17,19 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 - Roles drop off once the company closes them or after 120 days
 
 <!-- LISTINGS:START -->
-**278** open roles at **72** companies (tracking 272) · last updated **January 1, 2027**
+**276** open roles at **72** companies (tracking 272) · last updated **January 2, 2027**
 
 | | Software Engineering | Data, ML & AI | Product & Design |
 |---|---|---|---|
 | 🎓 **Internships** | [103 roles](#internships-software-engineering) | [83 roles](#internships-data-science-ml--ai) | [23 roles](#internships-product--design) |
-| 🚀 **New Grad & Entry Level** | [52 roles](#new-grad--entry-level-software-engineering) | [11 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
+| 🚀 **New Grad & Entry Level** | [50 roles](#new-grad--entry-level-software-engineering) | [11 roles](#new-grad--entry-level-data-science-ml--ai) | [6 roles](#new-grad--entry-level-product--design) |
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|:---:|---|
 | **Nuro** | 2027 Summer Intern, Embedded Software Engineer 🆕 | Mountain View, California (HQ) | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) | Dec 31 |
-| **Skydio** | Embedded Software Engineer Intern - Fall 2027 🆕 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | Dec 30 |
+| **Skydio** | Embedded Software Engineer Intern - Fall 2027 | San Mateo, California, United States | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | Dec 30 |
 | **Commonwealth Fusion** | Intern - Microwave Engineer - Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Dec 29 |
 | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Dec 21 |
 | **Lucid** | AME Intern - Logistics Engineering | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Dec 21 |
@@ -308,8 +308,6 @@ Every link goes straight to the company's own application page. No sign-ups, no 
 | **SpaceX** | New Graduate Engineer, Security Software (Starshield) | Hawthorne, CA<br>Washington, DC | [Apply](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) | Sep 11 |
 | **Mach Industries** | May 2027 New Graduate Engineer, Software | Huntington Beach, California, United States<br>San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4401995009) | Sep 10 |
 | **SpaceX** | New Graduate Engineer, Software (Starship) | Hawthorne, CA | [Apply](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | Sep 8 |
-| **DoorDash** | Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US | Los Angeles, CA<br>New York, NY<br>San Francisco, CA<br>+2 more | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) | Sep 4 |
-| **Scale AI** | Software Engineer - New Grad | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) | Sep 4 |
 
 [⬆ Back to top](#tech-internships--new-grad-roles-2027)
 

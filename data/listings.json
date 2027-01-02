@@ -4371,40 +4371,6 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002",
       "firstSeen": "2026-11-24",
       "posted": "2026-09-08"
-    },
-    {
-      "key": "greenhouse:doordashusa:8163709",
-      "ats": "greenhouse",
-      "slug": "doordashusa",
-      "company": "DoorDash",
-      "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "Los Angeles, CA",
-        "New York, NY",
-        "San Francisco, CA",
-        "Sunnyvale, CA",
-        "Seattle, WA"
-      ],
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-04"
-    },
-    {
-      "key": "greenhouse:scaleai:4730836005",
-      "ats": "greenhouse",
-      "slug": "scaleai",
-      "company": "Scale AI",
-      "title": "Software Engineer - New Grad",
-      "level": "newgrad",
-      "category": "swe",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
-      "firstSeen": "2026-11-24",
-      "posted": "2026-09-04"
     }
   ]
 }
